@@ -1,0 +1,194 @@
+/*vue-table表格*/
+.station-vue-table{
+  .vxe-table--body-wrapper{
+    height:700px;
+  }
+
+  .vxe-table--header-wrapper,.vxe-header--row,.vxe-table--header{
+    height: 100px;
+    font-size: 17px;
+  }
+  .vxe-body--column:not(.col--ellipsis){
+    height: 80px;
+  }
+  .vxe-pager{
+    //height: 100px;
+  }
+}
+
+
+/*内容页弹窗 Tabs  ----HXY 2019.07.19*/
+.station-main-pop-tabs {
+  background-color: rgba(255, 255, 255, 1);;
+  position: absolute;
+  z-index: 101;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  overflow: hidden;
+
+  .main-pop-tabs__right-btn{
+    z-index: 1001;
+    position: absolute;
+    padding-right: 100px;
+    right:0;
+    top:0;
+    height: 50px;
+    width: 50px;
+    min-width: 50%;
+    text-align: right;
+    line-height: 47px;
+  }
+  &__content.el-tabs{
+    .el-tabs__content{
+      padding: 0!important;
+    }
+  }
+  .el-tabs{
+    padding-right: 100px;
+    padding-left: 100px;
+    padding-top: 50px;
+    padding-bottom: 100px;
+    &__header,
+    &__nav-wrap,
+    &__nav-scroll,
+    &__nav,
+    &__item{
+      height: 48px;
+      line-height: 28px;
+      font-size: 30px;
+    }
+    &__header{
+      padding-left: 50px;
+    }
+    &__content{
+      height: calc(100% - 48px);
+      //background-color: #00ff80;
+
+      .el-form{
+        //padding-top: 100px;
+        //background-color: #00ff80;
+      }
+
+      .el-form-item__label{
+        width: 150px;
+        font-size: 20px;
+      }
+
+      .el-form-item{
+        //background-color: #cc0000;
+
+        .el-input{
+          width: 400px;
+          //height: 50px;
+          font-size: 20px;
+        }
+      }
+
+      .el-table{
+        width: 100%;
+        .el-table__row{
+          height: 55px;
+        }
+      }
+
+    }
+
+  }
+  .back-btn{
+    z-index: 1001;
+    top:8px;
+    left: 15px;
+    right: 15px;
+    position: absolute;
+    height: 100px;
+    width: 100px;
+    background-color: #2dc26b;
+  }
+  .start-btn{
+    //circle:50px;
+    height: 100px;
+    width: 100px;
+    display: block;
+    margin: 0 auto;
+    background-color: #2dc26b;
+  }
+
+  .finish-btn{
+    height: 100px;
+    width: 100px;
+    display: block;
+    margin: 0 auto;
+    background-color: #1c6ca1;
+  }
+  .pass-btn{
+    font-weight: bold;
+    //height: 80px;
+    width: 200px;
+    display: block;
+    margin: 0 auto;
+    background-color: #74FFA9;
+  }
+  .fail-btn{
+    font-weight: bold;
+    //height: 80px;
+    width: 200px;
+    display: block;
+    margin: 0 auto;
+    background-color: #cc0000;
+  }
+
+}
+/*内容页弹窗 Tabs END*/
+
+/*内容页默认表格样式----------------------------------------------------------------------------------------------*/
+.station-sub-page__card-box {
+  position: absolute;
+  left: 15px;
+  right: 15px;
+  top: 15px;
+  bottom: 15px;
+  &__body{
+    overflow: hidden;
+    position: absolute;
+    width: 100%;
+    padding:10px;
+    height: 100%;
+    overflow-y: auto;
+  }
+  .el-card__header {
+    padding: 0 15px;
+    height: 50px;
+    font-weight: bold;
+    .el-row{
+      height: 49px;
+      line-height: 49px;
+      .el-col{
+        height: 100%;
+        display: flex;
+        align-items: center;
+      }
+    }
+  }
+  .el-card__body {
+    padding: 0 !important;
+    position: relative;
+    height: calc(100% - 50px);
+    overflow: hidden;
+  }
+  &__pagination {
+    .el-pagination{
+      margin-top: 0!important;
+    }
+    background-color: #FFF;
+    //background-color: #2dc26b;
+    border-top:1px solid rgba(0,0,0,0.1);
+    position: absolute;
+    z-index: 999;
+    left:0;
+    right:0;
+    bottom: 0;
+    padding: 10px 15px !important;
+  }
+}

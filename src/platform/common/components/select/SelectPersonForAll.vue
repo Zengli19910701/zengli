@@ -1,0 +1,489 @@
+<template>
+  <el-dialog :visible.sync="visible"
+             :title="title"
+             :before-close="handleClose"
+             custom-class="select-shell-drawer"
+             width="1200px"
+             append-to-body>
+    <div class="split-pane"
+         :style="{height:height+'px'}">
+      <split-pane :default-percent='70'
+                  :min-percent="30"
+                  split="vertical">
+        <template slot="paneL">
+          <div v-if="isDataFromApi"
+               class="select-header"
+               style="border-bottom: 1px solid rgba(0,0,0,0.1)">
+            <el-row>
+              <el-col :span="24"
+                      style="padding:9px">
+                <Select-Box ref="groupTree"
+                            @select="groupSelectionHandler"
+                            :treeData="groupData"
+                            :model="currentGroup.name"
+                            width="200"
+                            placeholder="请选择集团"></Select-Box>
+                <Select-Box ref="organizationTree"
+                            :treeData="organizationData"
+                            @select="organizationSelectionHandler"
+                            width="200"
+                            :model="currentOrganization.name"
+                            placeholder="请选择业务单元"
+                            style="margin-left: 10px"></Select-Box>
+                <el-input v-model="searchString"
+                          placeholder="请输入姓名/曾用名/姓名拼音/手机号码进行查询"
+                          style="width: 200px;margin-left: 10px"
+                          size="small"
+                          @change="searchChangeHandler"
+                          clearable>
+                  <el-button slot="append"
+                             size="small"
+                             type="success"
+                             icon="el-icon-search"
+                             @click="searchHandler"></el-button>
+                </el-input>
+              </el-col>
+            </el-row>
+          </div>
+          <div class="select-person-box"
+               :style="isDataFromApi?{height:(height-86)+'px'}:{height:(height-36)+'px'}">
+            <el-row class="header">
+              <el-col :span="4"
+                      style="line-height: 30px;"
+                      class="text-align-left">
+                <el-checkbox v-if="!isSingle"
+                             v-model="checkedAll"
+                             @change="selectAllHandler"
+                             label="全选">全选
+                </el-checkbox>
+              </el-col>
+              <el-col v-if="isDataFromApi"
+                      :span="20"
+                      style="text-align: right">
+                <el-pagination @size-change="sizeChangeHandler"
+                               @current-change="currentChangeHandler"
+                               :current-page="pageIndex"
+                               :page-sizes="[50,100,150,200]"
+                               :page-size="pageSize"
+                               :total="totalPage"
+                               layout="total,  prev, pager, next, jumper, sizes">
+                </el-pagination>
+              </el-col>
+            </el-row>
+            <div class="select-person-box__main"
+                 v-loading="loading"
+                 :style="{height:(height-50)+'px'}">
+              <el-checkbox-group v-model="tempSelectionResult"
+                                 size="mini"
+                                 class="check-box">
+                <el-checkbox v-for="(item,index) in tableData"
+                             :label="item.id"
+                             :key="'tempSelectionResult'+index"
+                             @change="checkboxChangeHandler(item)"
+                             border>{{item.name}}
+                </el-checkbox>
+              </el-checkbox-group>
+            </div>
+          </div>
+        </template>
+        <template slot="paneR">
+          <el-container class="select-result-box"
+                        direction="vertical">
+            <el-header height="36px">选择结果：</el-header>
+            <el-main>
+              <div class="tags-box">
+                <el-tag size="medium"
+                        style="margin:0 5px 5px 0"
+                        v-for="(item,index) in selectionResult"
+                        :key="'tag'+index"
+                        closable
+                        @close="tagCloseHandler(item)">{{item.name}}
+                </el-tag>
+              </div>
+              <div class="footer-box">
+                <el-button size="small"
+                           @click="clearResultHandler">清空选择结果</el-button>
+                <el-button type="success"
+                           size="small"
+                           @click="submitResultHandler">保存选择结果</el-button>
+              </div>
+            </el-main>
+          </el-container>
+        </template>
+      </split-pane>
+    </div>
+  </el-dialog>
+</template>
+
+<script>
+import splitPane from 'vue-splitpane';
+import SelectBox from './components/SelectBox';
+
+export default {
+  name: "selectPersonForAll",
+  props: {
+    title: {
+      type: String,
+      default: "选择个人档案",
+    },
+    height: {
+      type: Number,
+      default: 500,
+    },
+    //是否为单选
+    isSingle: {
+      type: Boolean,
+      default: false
+    },
+    // 选中数据的回显数据
+    importData: {
+      type: Array,
+      default: () => {
+        return []
+      },
+    },
+    // 数据来源于Api
+    isDataFromApi: {
+      type: Boolean,
+      default: true
+    },
+    // 传入数据:  如果 isDataFromApi 为 false  则必须传入源数据
+    sourceData: {
+      type: Array,
+      default: () => {
+        return []
+      }
+    }
+  },
+  components: {
+    splitPane,
+    SelectBox
+  },
+  computed: {},
+  watch: {},
+  data () {
+    return {
+      searchString: '',
+      tableData: [],
+      visible: false,
+      //当前选择业务单元
+      currentOrganization: {
+        name: '',
+        id: ''
+      },
+      checkedAll: false,
+      //当前选择集团
+      currentGroup: {
+        name: '',
+        id: ''
+      },
+      loading: false,
+      //业务单元树数据
+      organizationData: [],
+      //集团树数据
+      groupData: [],
+      //分页 当前页
+      pageIndex: 1,
+      //分页 大小
+      pageSize: 50,
+      //分页 总个数
+      totalPage: 0,
+      //选择结果
+      selectionResult: [],
+      //暂存选择数据
+      tempSelectionResult: [],
+      messageBox: ''
+    }
+  },
+  created () {
+
+
+  },
+  mounted () {
+
+  },
+  methods: {
+    //初始化
+    init () {
+      this.visible = true;
+
+      this.selectionResult = this.importData;
+      //如果数据来自API
+      if (this.isDataFromApi) {
+        this.loading = true;
+        this.tempSelectionResult = [];
+        this.pageIndex = 1;
+        this.pageSize = 50;
+        this.searchString = '';
+        this.totalPage = 0;
+        this.importData.forEach(item => {
+          this.tempSelectionResult.push(item.id)
+        });
+        //请求集团数据
+        this.getGroupData();
+      } else {
+        //如果数据来自外部传入
+        //如果数据长度等于0
+        this.selectionResult = [];
+        this.tempSelectionResult = [];
+        this.tableData = []
+        if (this.sourceData.length === 0) {
+          this.$confirm(`暂无人员数据可供选择！`, {
+            confirmButtonText: '确定',
+            type: 'warning'
+          }).then(() => {
+
+          })
+        } else {
+          this.tableData = this.sourceData;
+          this.selectionResult = this.importData;
+          this.importData.forEach(item => {
+            this.tempSelectionResult.push(item.id)
+          });
+          this.checkAllFlag()
+        }
+      }
+
+    },
+    //提交数据处理
+    submitResultHandler () {
+      //提交结果
+      //输出
+      this.$emit('submit', this.selectionResult)
+      this.visible = false;
+    },
+    //分页大小发生变化
+    sizeChangeHandler (val) {
+      this.pageSize = val;
+      this.pageIndex = 1;
+      this.getSysPersonnel()
+    },
+    // 分页空间 当前页改变 触发事件方法
+    currentChangeHandler (val) {
+      this.pageIndex = val;
+      this.getSysPersonnel()
+    },
+    //搜索处理
+    searchHandler () {
+      this.pageIndex = 1
+      this.totalPage = 0
+      this.getSysPersonnel()
+    },
+    //标签关闭处理
+    tagCloseHandler (data) {
+      this.tempSelectionResult = this.tempSelectionResult.filter(item => item !== data.id);
+      this.selectionResult = this.selectionResult.filter(item => item.id !== data.id);
+      this.checkedAll = false
+    },
+    //搜索框值变化处理
+    searchChangeHandler (val) {
+      if (!this.searchString) {
+        this.pageIndex = 1
+        this.totalPage = 0
+        this.getSysPersonnel()
+      }
+    },
+    //清空所有选择
+    clearResultHandler () {
+      this.checkedAll = false
+      this.tempSelectionResult = [];
+      this.selectionResult = [];
+    },
+    //全选处理
+    selectAllHandler (val) {
+      if (val) {
+        //全选
+        this.tableData.forEach((item, index) => {
+          let has = this.tempSelectionResult.indexOf(item.id);
+          if (has === -1) {
+            this.tempSelectionResult.push(item.id);
+            this.selectionResult.push({
+              id: item.id,
+              name: item.name,
+            })
+          }
+        })
+      } else {
+        //全不选
+        this.tableData.forEach((item, index) => {
+          this.tempSelectionResult = this.tempSelectionResult.filter(itemA => itemA !== item.id);
+          this.selectionResult = this.selectionResult.filter(itemB => itemB.id !== item.id);
+        })
+      }
+    },
+    //checkbox 变化处理
+    checkboxChangeHandler (data) {
+      //是否单选
+      if (!this.isSingle) {
+        // 多选
+        let has = false;
+        this.selectionResult.forEach((item, index) => {
+          if (item.id === data.id) {
+            this.selectionResult.splice(index, 1)
+            has = true;
+            this.checkedAll = false;
+          }
+        });
+        if (!has) {
+          this.selectionResult.push({
+            id: data.id,
+            name: data.name
+          })
+          this.checkAllFlag()
+        }
+      } else {
+        // 单选
+        this.tempSelectionResult = [];
+        this.selectionResult = [];
+        this.tempSelectionResult.push(data.id);
+        this.selectionResult.push({ id: data.id, name: data.name })
+      }
+    },
+    //关闭前的回调
+    handleClose (done) {
+      done();
+    },
+
+    //集团选择处理
+    groupSelectionHandler (data) {
+      this.currentGroup = data;
+      this.loading = true;
+      this.pageIndex = 1;
+      this.pageSize = 50;
+      this.totalPage = 0;
+      this.checkedAll = false;
+      this.getOrganizationData()
+    },
+    //业务单元选择处理
+    organizationSelectionHandler (data) {
+      this.currentOrganization = data;
+      this.loading = true;
+      this.pageIndex = 1
+      this.totalPage = 0
+      this.getSysPersonnel()
+    },
+    //请求集团树目录
+    getGroupData () {
+      this.$http({
+        url: this.$http.adornUrl('/orgGroups/list/all'),
+        method: 'get',
+        params: this.$http.adornParams({})
+      }).then(result => {
+        if (result.data.code === 40000) {
+          this.groupData = result.data.list;
+          if (result.data.list.length > 0) {
+            this.currentGroup.id = this.groupData[0].id;
+            this.currentGroup.name = this.groupData[0].name;
+            //请求业务单元数据
+            this.getOrganizationData();
+          } else {
+            this.tableData = [];
+            this.organizationData = [];
+            this.loading = false;
+            this.currentGroup = {
+              name: '',
+              id: ''
+            }
+          }
+        } else {
+          this.$message({
+            type: 'error',
+            message: result.data.msg
+          })
+        }
+
+      })
+    },
+    /**
+     * 请求人员信息表格数据和分页数据
+     */
+    getSysPersonnel () {
+      this.checkedAll = false;
+      let params = {
+        //业务单元ID
+        groupId: this.currentGroup.id,
+        organizationId: this.currentOrganization.id,
+        current: this.pageIndex,
+        size: this.pageSize,
+        searchString: this.searchString,
+      };
+
+      this.$http({
+        url: this.$http.adornUrl('/bdPersonDocs'),
+        params: this.$http.adornParams(params),
+        method: 'get'
+      }).then((result) => {
+        if (result.data.code === 40000) {
+          this.tableData = result.data.page.records;
+          this.loading = false;
+          //重置选择结果
+          this.totalPage = result.data.page.total;
+          this.checkAllFlag()
+        } else {
+          this.$message({
+            type: 'danger',
+            message: result.data.msg
+          })
+        }
+
+      }).catch(() => {
+
+      })
+    },
+    checkAllFlag () {
+      let selectedIdList = [];
+      this.selectionResult.forEach(selected => {
+        selectedIdList.push(selected.id)
+      });
+      if (this.tableData.length > 0) {
+        let existAllFlag = true;
+        this.tableData.forEach(item => {
+          if (selectedIdList.indexOf(item.id) < 0) {
+            existAllFlag = false
+          }
+        });
+        if (existAllFlag) {
+          this.checkedAll = true
+        }
+      }
+    },
+    //请求业务单元表格数据
+    getOrganizationData () {
+      let url = '/orgOrganizations/list/all';
+      this.$http({
+        url: this.$http.adornUrl(url),
+        method: 'get',
+        params: this.$http.adornParams({
+          'groupId': this.currentGroup.id
+        })
+      }).then(result => {
+        if (result.data.code === 40000) {
+          if (result.data.list.length > 0) {
+            this.organizationData = result.data.list;
+            this.currentOrganization.id = this.organizationData[0].id;
+            this.currentOrganization.name = this.organizationData[0].name;
+            this.getSysPersonnel()
+          } else {
+            this.tableData = [];
+            this.organizationData = [];
+            this.loading = false;
+            this.currentOrganization = {
+              id: '',
+              name: ''
+            }
+          }
+
+        } else {
+          this.$message({
+            type: 'danger',
+            message: result.data.msg
+          })
+        }
+      })
+    },
+  }
+}
+</script>
+
+<style lang="scss">
+</style>

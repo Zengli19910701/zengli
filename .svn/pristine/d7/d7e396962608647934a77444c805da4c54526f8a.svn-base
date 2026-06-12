@@ -1,0 +1,13 @@
+{
+  "name": "@interactjs/utils",
+  "version": "1.10.8",
+  "peerDependencies": {},
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": [
+    "**/index.js",
+    "**/index.prod.js"
+  ],
+  "license": "MIT"
+}

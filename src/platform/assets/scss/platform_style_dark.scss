@@ -1,0 +1,654 @@
+@import "mixi.scss";
+
+.custom-dark {
+  /*共用样式
+  ------------------------------ */
+  .hover:hover {
+    background-color: mix(#000, $light--sidebar--bg, 40%);
+  }
+
+  button.el-button i {
+    color: #fff;
+  }
+
+  /* 信息提示盒子
+  ------------------------------ */
+  //信息提示盒子
+  .message-box {
+    &__nothing {
+      .el-col {
+        color: $light--color--text-4;
+      }
+    }
+
+    &__content {
+      .message-box__list {
+        .item {
+          border-top-color: mix(#000, $dark--bg--color, 20%);
+
+          .title {
+            color: $light--color--text-7;
+          }
+
+          .time {
+            color: $light--color--text-4;
+          }
+
+          .content {
+            color: $light--color--text-5;
+          }
+        }
+      }
+
+      .el-collapse {
+        .el-collapse-item {
+          .el-collapse-item__header {
+            color: $light--color--text-6;
+          }
+        }
+      }
+    }
+
+    &__foot {
+      border-top-color: mix(#000, $dark--bg--color, 30%);
+
+      .btn:nth-child(1) {
+        border-right-color: mix(#000, $dark--bg--color, 30%);
+      }
+    }
+  }
+
+
+
+  /* 内容页弹窗
+  ------------------------------ */
+  .main-pop-page {
+    background-color: $dark--bg--color;
+
+    &__footer {
+      background-color: rgba(0, 0, 0, 0.1);
+      border-top-color: rgba(0, 0, 0, 0.3);
+    }
+
+    &__header {
+      background-color: rgba(0, 0, 0, 0.1);
+      border-bottom-color: rgba(0, 0, 0, 0.3);
+
+      .title {
+        color: #FFF;
+      }
+    }
+  }
+
+  //loading 层
+  .el-loading-mask {
+    //background-color: rgba(0, 0, 0, 0.7);
+    background-color: rgba(mix(#fff, $dark--bg--color, 10%), .7);
+  }
+
+  //人员选择组件
+  #selectUser, #selectPersonnel {
+    .header-form {
+      background-color: rgba(0, 0, 0, 0.2);
+      border-bottom: none;
+    }
+
+    .left-menu {
+      background-color: rgba(0, 0, 0, 0.2);
+      border: none;
+      margin-top: 0;
+
+      .user-left-menu {
+        border: none;
+
+        .el-tree {
+          background-color: rgba(0, 0, 0, 0.1);
+        }
+      }
+    }
+  }
+
+  //时间日期选择控件
+  .el-date-editor--datetimerange {
+    .el-range-input {
+      background-color: transparent;
+    }
+  }
+
+  //tooltip弹窗
+  .el-tooltip__popper {
+    color: #FFF;
+  }
+
+  .el-tooltip__popper.is-dark {
+    background-color: $dark--bg--color;
+  }
+
+  .popper__arrow {
+    background-color: transparent;
+    border-bottom-color: transparent !important;
+  }
+
+  .popper__arrow::after {
+    border-bottom-color: $dark--bg--color !important;
+  }
+
+  //按钮
+  .el-button.el-button--default:focus {
+    background-color: $dark--bg--color;
+  }
+
+  .el-button.el-button--default:hover {
+    background-color: mix(#000, $dark--bg--color, 10%);
+  }
+
+  //index 头部导航菜单
+  .header-nav {
+    .el-menu--horizontal > .el-menu-item:not(.is-disabled):hover {
+      background-color: mix(#000, $dark--bg--color, 40%);
+    }
+
+  }
+
+  //修改密码
+  .form-container {
+    background: transparent;
+  }
+
+
+  //表格
+
+  /* vxe-table */
+  div.vxe-table {
+    // 2020-6-23 8：10
+    // author: quxin
+    // 调整暗色模式下表格上边框的颜色，将其变为暗色
+    &::before,&::after {
+      border-color: mix(#000, $dark--bg--color, 30%);
+    }
+
+    div.vxe-table--main-wrapper {
+      font-family: "Helvetica Neue", Helvetica, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "\5FAE\8F6F\96C5\9ED1", Arial, sans-serif;
+
+      div.vxe-table--header-wrapper.body--wrapper {
+        background-color: $dark--bg--color;
+
+        div.vxe-table--header-border-line {
+          border-color: $dark-border-color;
+        }
+      }
+
+      div.vxe-table--header-wrapper.body--wrapper {
+        table.vxe-table--header thead tr.vxe-header--row {
+          th.vxe-header--column {
+            background-image: linear-gradient($dark-border-color, $dark-border-color), -webkit-gradient(linear, left top, left bottom, from(#272F3E), to(#272F3E));
+
+            span.vxe-checkbox--icon::before {
+              background-color: $dark--bg--color;
+              border-color: $dark-checkbox-border-color;
+              border-width: 1px;
+            }
+
+            div.vxe-cell {
+              color: $dark-table-header-color;
+            }
+          }
+        }
+      }
+
+      div.vxe-table--body-wrapper.body--wrapper {
+        background-color: $dark--bg--color;
+        table.vxe-table--body tbody tr.vxe-body--row {
+          background-color: $dark--bg--color;
+
+          td.vxe-body--column {
+            background-image: linear-gradient($dark-border-color, $dark-border-color), -webkit-gradient(linear, left top, left bottom, from(#272F3E), to(#272F3E));
+
+            span.vxe-checkbox--icon::before {
+              background-color: $dark--bg--color;
+              border-color: $dark-checkbox-border-color;
+              border-width: 1px;
+            }
+
+            div.vxe-cell {
+              color: $dark-table-body-color;
+            }
+          }
+        }
+      }
+    }
+
+    div.vxe-table--border-line {
+      border-color: $dark-border-color;
+      // 2020-6-23 8：10
+      // author: quxin
+      // 调整暗色模式下表格上边框的颜色，将其变为暗色
+      &::before,&::after{
+        border-color: mix(#000, $dark--bg--color, 30%);
+      }
+    }
+  }
+
+
+  /* vxe分页 */
+  div.vxe-pager {
+    font-family: "Helvetica Neue", Helvetica, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "\5FAE\8F6F\96C5\9ED1", Arial, sans-serif;
+    background-color: rgba(0, 0, 0, 0.2);
+    border: none;
+
+    div.vxe-pager--wrapper {
+      input {
+        background-color: $dark--bg--color;
+        border-color: $dark-pager-border-color;
+        color: $dark-pager-color;
+      }
+
+      input:hover {
+        border-color: $dark-pager-border-hover-color;
+      }
+
+      input:focus {
+        border-color: $dark-pager-border-focus-color;
+      }
+
+      ul.vxe-pager--btn-wrapper {
+        li {
+          background-color: $dark--bg--color;
+          border-color: $dark-pager-border-color;
+          color: $dark-pager-color;
+        }
+
+        li.is--active {
+          color: $dark--bg--color;
+        }
+      }
+
+      span.vxe-pager--prev-btn, span.vxe-pager--next-btn {
+        background-color: $dark--bg--color;
+        border-color: $dark-pager-border-color;
+        color: $dark-pager-color;
+      }
+    }
+  }
+
+
+  /* el-table */
+  .el-table--striped {
+    .el-table__body {
+      tr.el-table__row--striped td {
+        background-color: transparent;
+      }
+    }
+
+  }
+
+  .el-table {
+    background-color: mix(#fff, $dark--bg--color, 80%);
+    //color: mix(#000, $light--content-color, 70%);
+
+    /*td {
+      background-color: rgba(0, 0, 0, 0.1);
+      border-bottom: 1px solid mix(#000, $light--content-color, 10%);
+    }
+
+    th {
+      //background-color: rgba(0, 0, 0, 0.3);
+      background-color: mix(#fff, $dark--bg--color, 15%);
+      color: mix(#000, $light--content-color, 10%);
+    }
+
+    tr{
+      background-color: mix(#fff, $dark--bg--color, 80%);
+    }*/
+  }
+
+  .el-table__empty-block {
+    background-color: mix(#fff, $dark--bg--color, 5%);
+  }
+
+  .el-table__expanded-cell {
+    background-color: #a3a3a3;
+  }
+
+  //dialog 弹窗
+  .el-dialog {
+    &__header {
+      background-color: mix(#000, $dark--bg--color, 10%);
+      border-color: mix(#FFF, $dark--bg--color, 20%);
+    }
+  }
+
+  //表格等级色彩配置
+  .el-table__row--level-1 {
+    background-color: mix($light--color--level-1, $dark--bg--color, 5%) !important;
+
+    .el-tag {
+      color: mix($light--color--level-1, $dark--bg--color, 95%);
+      border-color: mix($light--color--level-1, $dark--bg--color, 95%);
+      background-color: mix(#000, $dark--bg--color, 10%);
+    }
+
+    .key-name {
+      color: mix($light--color--level-1, $dark--bg--color, 95%);
+
+    }
+  }
+
+  .el-table__row--level-2 {
+    background-color: mix($light--color--level-2, $dark--bg--color, 5%) !important;
+
+    .el-tag {
+      color: mix($light--color--level-2, $dark--bg--color, 95%);
+      border-color: mix($light--color--level-2, $dark--bg--color, 95%);
+      background-color: mix(#000, $dark--bg--color, 10%);
+    }
+
+    .key-name {
+      color: mix($light--color--level-2, $dark--bg--color, 95%);
+
+    }
+  }
+
+  .el-table__row--level-3 {
+    background-color: mix($light--color--level-3, $dark--bg--color, 5%) !important;
+
+    .el-tag {
+      color: mix($light--color--level-3, $dark--bg--color, 95%);
+      border-color: mix($light--color--level-3, $dark--bg--color, 95%);
+      background-color: mix(#000, $dark--bg--color, 10%);
+    }
+
+    .key-name {
+      color: mix($light--color--level-3, $dark--bg--color, 95%);
+
+    }
+  }
+
+  .el-table__row--level-4 {
+    background-color: mix($light--color--level-4, $dark--bg--color, 5%) !important;
+
+    .el-tag {
+      color: mix($light--color--level-4, $dark--bg--color, 95%);
+      border-color: mix($light--color--level-4, $dark--bg--color, 95%);
+      background-color: mix(#000, $dark--bg--color, 10%);
+    }
+
+    .key-name {
+      color: mix($light--color--level-4, $dark--bg--color, 95%);
+
+    }
+  }
+
+  .el-table__row--level-5 {
+    background-color: mix($light--color--level-5, $dark--bg--color, 5%) !important;
+
+    .el-tag {
+      color: mix($light--color--level-5, $dark--bg--color, 95%);
+      border-color: mix($light--color--level-5, $dark--bg--color, 95%);
+      background-color: mix(#000, $dark--bg--color, 10%);
+    }
+
+    .key-name {
+      color: mix($light--color--level-5, $dark--bg--color, 95%);
+
+    }
+  }
+
+  .el-table__row--level-6 {
+    background-color: mix($light--color--level-6, $dark--bg--color, 5%) !important;
+
+    .el-tag {
+      color: mix($light--color--level-6, $dark--bg--color, 95%);
+      border-color: mix($light--color--level-6, $dark--bg--color, 95%);
+      background-color: mix(#000, $dark--bg--color, 10%);
+    }
+
+    .key-name {
+      color: mix($light--color--level-6, $dark--bg--color, 95%);
+
+    }
+  }
+
+  .el-table__row--level-7 {
+    background-color: mix($light--color--level-7, $dark--bg--color, 5%) !important;
+
+    .el-tag {
+      color: mix($light--color--level-7, $dark--bg--color, 95%);
+      border-color: mix($light--color--level-7, $dark--bg--color, 95%);
+      background-color: mix(#000, $dark--bg--color, 10%);
+    }
+
+    .key-name {
+      color: mix($light--color--level-7, $dark--bg--color, 95%);
+
+    }
+  }
+
+
+
+  //卡片色彩配置
+  .el-card {
+    border-radius: 0;
+    border: none;
+    background-color: mix(#000, $dark--bg--color, 20%);
+    box-shadow: none;
+
+    &__header {
+      background-image: none;
+      background-color: mix(#000, $dark--bg--color, 30%);
+      border-color: $dark--bg--color;
+
+      .el-col.card-title {
+        color: $light--color--text-7;
+      }
+    }
+
+    .card-body-title {
+      color: #606266;
+    }
+  }
+
+
+
+
+  /*新建流程页面  ----HXY 2019.07.25
+------------------------------*/
+  //左侧树状目录
+  .split-pane {
+    .left-card-menu {
+      .split-pane__card__header {
+        border-bottom: 1px solid rgba(0, 0, 0, 0.3);
+        background-color: mix(#000, $dark--bg--color, 30%);
+      }
+    }
+  }
+
+
+  /*新建流程页面 -----------------END ----HXY 2019.7.25 */
+
+
+  /*工作流程图组件----------------------------------------------------*/
+  .flow-box {
+
+    .flow-box__header {
+      background-color: rgba(0, 0, 0, 0.2);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.4);
+    }
+
+    .flow-box__body {
+      .flow-chart-box {
+
+        .palette {
+          background-color: rgba(0, 0, 0, 0.4);
+        }
+
+        .diagram {
+
+        }
+
+        .flow-chart__action-bar {
+          background-color: rgba(0, 0, 0, 0.4);
+        }
+      }
+    }
+  }
+
+  .flow-right-pop {
+
+    background-color: mix($dark--bg--color, $color--dark, 60%);
+
+    &__main {
+      .el-divider {
+        background-color: $light--color--text-4;
+      }
+
+      .el-divider__text {
+        background-color: mix($dark--bg--color, $color--dark, 60%);
+      }
+    }
+
+    &__header {
+      border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+
+      background-color: rgba(0, 0, 0, 0.1);
+
+      .title {
+        color: $light--color--text-7;
+      }
+
+      .close {
+        border-right: 1px solid rgba(0, 0, 0, 0.1);
+      }
+
+      .close:hover {
+        background-color: rgba(0, 0, 0, 0.1);
+      }
+    }
+
+  }
+
+  /*工作流程图组件-----------------------------------------END-----------*/
+
+  /*选择弹窗内部样式 ----------------------------------*/
+  .select-shell-drawer {
+    .el-drawer__header {
+      border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+      color: $light--color--text-7;
+      background-color: mix($dark--bg--color, #000, 80%);
+    }
+
+    .select-header {
+      background-color: mix($dark--bg--color, #000, 90%)
+    }
+
+    //选择结果
+    .select-result-box {
+      .el-header {
+        color: $light--color--text-6;
+        background-color: mix($dark--bg--color, #000, 90%);
+        border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+      }
+    }
+
+    //表格样式
+    .select-table {
+      border-top: 1px solid rgba(0, 0, 0, 0.2);
+
+      .gutter {
+        width: 8px !important;
+        background-color: mix($dark--bg--color, #000, 90%);
+      }
+
+      .select-table-header-cell {
+        background-color: mix($dark--bg--color, #000, 90%);
+      }
+    }
+
+    //人员选择弹窗内容容器checkBoxGroup 样式
+    .select-person-box {
+      .header {
+        background-color: mix($dark--bg--color, #000, 90%);
+        border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+      }
+    }
+  }
+
+  /*  选择弹窗内部样式-------------------------------END---*/
+
+  //平台自定义卡片
+  .el-card.pf-card > .el-card__header {
+    background-color: rgba(0, 0, 0, 0.2);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.4);
+
+    .pf-card-header__title {
+      color: $light--color--text-6
+    }
+  }
+
+  .pf-card-btn-group {
+    .el-button {
+      border-left: 1px solid rgba(255, 255, 255, .1) !important;
+      background-color: unset;
+    }
+
+    .el-button--primary {
+      color: $dark--color--primary;
+    }
+
+    .el-button--success {
+      color: $dark--color--success;
+    }
+
+    .el-button--warning {
+      color: $dark--color--warning;
+    }
+
+    .el-button--danger {
+      color: $dark--color--warning;
+    }
+  }
+
+  //平台自定义卡片
+  .el-card.pf-card > .el-card__header {
+    background-color: rgba(0, 0, 0, 0.2);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.4);
+
+    .pf-card-header__title {
+      color: $light--color--text-6
+    }
+  }
+
+  .pf-card-btn-group {
+    .el-button {
+      border-left: 1px solid rgba(255, 255, 255, .1) !important;
+      background-color: unset;
+    }
+
+    .el-button--primary {
+      color: $dark--color--primary;
+    }
+
+    .el-button--success {
+      color: $dark--color--success;
+    }
+
+    .el-button--warning {
+      color: $dark--color--warning;
+    }
+
+    .el-button--danger {
+      color: $dark--color--warning;
+    }
+  }
+
+  .sub-page__card-box {
+    &__body {
+      background-color: rgba(0, 0, 0, 0.2);
+    }
+
+    &__pagination {
+      background-color: rgb(35, 42, 55);
+      border-top: 1px solid rgb(39, 47, 62);
+    }
+  }
+}

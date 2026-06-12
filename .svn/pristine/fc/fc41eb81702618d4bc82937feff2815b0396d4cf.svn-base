@@ -1,0 +1,101 @@
+{
+  "name": "szf_a-vue",
+  "version": "0.3.1",
+  "private": true,
+  "scripts": {
+    "serve": "vue-cli-service serve --port 2200",
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint"
+  },
+  "dependencies": {
+    "@tinymce/tinymce-vue": "^3.2.2",
+    "axios": "^0.18.1",
+    "core-js": "^2.6.12",
+    "dayjs": "^1.10.7",
+    "dhtmlx-gantt": "^8.0.6",
+    "echarts": "^5.4.1",
+    "echarts-liquidfill": "^3.1.0",
+    "element-ui": "2.13.1",
+    "font-awesome": "^4.7.0",
+    "gridjs": "^6.0.6",
+    "highcharts-vue": "^1.4.0",
+    "jquery": "^3.4.1",
+    "jsbarcode": "^3.11.0",
+    "lodash": "^4.17.11",
+    "nprogress": "^0.2.0",
+    "qrcode": "^1.4.4",
+    "qs": "^6.7.0",
+    "tinymce": "^5.4.2",
+    "vue": "^2.6.10",
+    "vue-codemirror": "^4.0.6",
+    "vue-cookie": "^1.1.4",
+    "vue-fullpage.js": "^0.1.7",
+    "vue-grid-layout": "^2.3.12",
+    "vue-i18n": "^8.12.0",
+    "vue-pdf": "^4.1.0",
+    "vue-print-nb": "^1.7.5",
+    "vue-router": "^3.4.3",
+    "vue-splitpane": "^1.0.6",
+    "vuescroll": "^4.12.2",
+    "vuex": "^3.0.1",
+    "vxe-table": "^3.3.5",
+    "webuploader": "^0.1.8",
+    "xe-ajax": "^4.0.4",
+    "xe-utils": "^3.2.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@vue/cli-plugin-babel": "^3.9.2",
+    "@vue/cli-plugin-eslint": "^3.9.2",
+    "@vue/cli-service": "^3.9.2",
+    "babel-eslint": "^10.0.1",
+    "babel-polyfill": "^6.26.0",
+    "babel-preset-env": "^1.7.0",
+    "babel-preset-es2015-ie": "^6.7.0",
+    "element-theme-chalk": "2.13.1",
+    "es6-promise": "4.2.8",
+    "eslint": "^5.16.0",
+    "eslint-config-standard": "^12.0.0",
+    "eslint-friendly-formatter": "^4.0.1",
+    "eslint-loader": "^2.2.1",
+    "eslint-plugin-html": "^5.0.0",
+    "eslint-plugin-import": "^2.17.2",
+    "eslint-plugin-node": "^9.0.1",
+    "eslint-plugin-promise": "^4.2.1",
+    "eslint-plugin-standard": "^4.0.0",
+    "gulp": "^4.0.2",
+    "gulp-clean-css": "^4.2.0",
+    "gulp-css-wrap": "^0.1.2",
+    "less": "^3.9.0",
+    "less-loader": "^5.0.0",
+    "mockjs": "^1.1.0",
+    "node-sass": "^4.12.0",
+    "sass": "^1.22.5",
+    "sass-loader": "^7.1.0"
+  },
+  "eslintConfig": {
+    "root": true,
+    "env": {
+      "node": true
+    },
+    "extends": [
+      "plugin:vue/essential",
+      "eslint:recommended"
+    ],
+    "rules": {},
+    "parserOptions": {
+      "parser": "babel-eslint"
+    }
+  },
+  "postcss": {
+    "plugins": {
+      "autoprefixer": {}
+    }
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not ie <= 8",
+    "chrome >= 30"
+  ]
+}

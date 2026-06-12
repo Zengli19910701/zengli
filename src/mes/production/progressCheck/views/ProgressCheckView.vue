@@ -1,0 +1,339 @@
+<template>
+  <article>
+    <split-page>
+      <div slot="leftContent">
+        <el-input size="small"
+                  clearable
+                  placeholder="输入关键字订单分类"
+                  v-model.trim="filterText">
+        </el-input>
+        <el-tree
+            empty-text="当前无订单分类"
+            :data="tableData"
+            :render-after-expand="false"
+            :props="defaultProps"
+            node-key="id"
+            :default-expand-all="false"
+            :expand-on-click-node="false"
+            :check-on-click-node="true"
+            :check-strictly="true"
+            :highlight-current="true"
+            :filter-node-method="filterNode"
+            ref="selectTree"
+            accordion
+            @check-change="checkTree">
+        </el-tree>
+      </div>
+
+      <div slot="header">
+        <vxe-toolbar>
+          <!--                        <vxe-toolbar custom print export>-->
+          <template v-slot:buttons>
+            <el-col :span="12" class="text-align-left">
+              <el-input
+                  placeholder="输入订单编号/编码/产品编码/名称进行搜索"
+                  size="small"
+                  v-model.trim="search"
+                  clearable
+                  style="margin-right: 10px;width: 80%;">
+                <el-button slot="append"
+                           icon="el-icon-search" @click="getDataList"></el-button>
+              </el-input>
+
+              <el-button-group>
+                <el-tooltip class="item" content="重置刷新" placement="top-start"
+                            effect="light">
+                  <el-button class="reset-btn"
+                             type="media"
+                             size="small"
+                             icon="el-icon-refresh"
+                             @click="refresh()">
+                  </el-button>
+                </el-tooltip>
+              </el-button-group>
+            </el-col>
+          </template>
+          <template v-slot:tools>
+            <!--                <vxe-button title="新增" type="submit" :circle="true" @click="addOrUpdateHandle('')"-->
+            <!--                            :disabled="!firstDataId.length>0" style="text-align: right"-->
+            <!--                            icon="vxe-icon&#45;&#45;plus"></vxe-button>-->
+            <!--                <vxe-button title="批量删除" type="submit" :circle="true" icon="el-icon-delete"-->
+            <!--                            @click="deleteHandle(false)"-->
+            <!--                            :disabled="dataListSelectionsId.length <= 0"-->
+            <!--                            style="margin-right: 12px"></vxe-button>-->
+          </template>
+        </vxe-toolbar>
+      </div>
+
+      <vxe-table
+          slot="body"
+          border
+          align="center"
+          size="small"
+          show-overflow
+          highlight-current-row
+          highlight-current-column
+          @current-change="handleCurrentChange"
+          @checkbox-change="selectionChangeHandle"
+          @checkbox-all="selectionChangeHandle"
+          :data="dataList">
+        <!--                        <vxe-table-column type="checkbox" width="60"></vxe-table-column>-->
+        <vxe-table-column type="seq" width="60" align="center"></vxe-table-column>
+        <vxe-table-column field="orderNo" title="订单编号"></vxe-table-column>
+        <vxe-table-column field="inventoryNo" title="存货编号"></vxe-table-column>
+        <vxe-table-column field="inventoryName" title="存货名称"></vxe-table-column>
+        <vxe-table-column field="qty" title="订单数量"></vxe-table-column>
+        <vxe-table-column field="planStartTime" title="计划开始时间"></vxe-table-column>
+        <vxe-table-column field="planEndTime" title="计划结束时间"></vxe-table-column>
+        <vxe-table-column
+            align="center"
+            title="生产进度">
+          <template slot-scope="scope">
+            <div style="margin: -1px 0 4px 0">
+              <el-progress :text-inside="true" :color="customColors" stroke-linecap="square" :stroke-width="10"
+                           :percentage="scope.row.progress*1000/10" style="margin-top: 4px"></el-progress>
+              <el-progress :text-inside="true" :color="customColors" stroke-linecap="square" :stroke-width="10"
+                           :percentage="scope.row.progress*1000/10" style="margin-top: 4px"></el-progress>
+            </div>
+          </template>
+        </vxe-table-column>
+        <vxe-table-column field="state" title="项目状态"></vxe-table-column>
+        <vxe-table-column title="操作" width="220" align="center">
+          <template slot-scope="scope">
+            <el-button type="text" size="mini" status="warning"
+                       @click="progressCheckHandle(scope.row)">查看
+            </el-button>
+          </template>
+        </vxe-table-column>
+      </vxe-table>
+      <vxe-pager
+          slot="footer"
+          perfect
+          size="small"
+          :current-page="current"
+          :page-size="size"
+          :total="total"
+          :layouts="['PrevPage','JumpNumber','NextPage','FullJump','Sizes','Total',]"
+          @page-change="currentChangeHandle"
+      ></vxe-pager>
+    </split-page>
+  </article>
+</template>
+​
+<script>
+import singleSelectionTree from '@/platform/common/components/SingleSelectionTree'
+import splitPane from 'vue-splitpane';
+
+export default {
+  name: 'Package',
+  data() {
+    return {
+
+      customColors: [
+        {color: '#f56c6c', percentage: 20},
+        {color: '#e6a23c', percentage: 40},
+        {color: '#5cb87a', percentage: 60},
+        {color: '#1989fa', percentage: 80},
+        {color: '#6f7ad3', percentage: 100}
+      ],
+
+      filterText: '',
+      defaultProps: {
+        label: 'name',
+        id: 'id',
+        children: 'children'
+      },
+      disabled: false,
+      firstDataName: '',
+      processDate: [],
+      workOrderId: '',
+      firstDataId: '',
+      tableData: [],
+      childData: [],
+      dataList: [],
+      dataListLoading: false,
+      currentOrgGroupId: '',
+      current: 1,
+      size: 10,
+      total: 0,
+      //message实例容器  用于关闭上一个message
+      messageBox: null,
+      search: '',
+      dataListSelectionsId: '',
+      dataListSelectionsName: '',
+
+      data: {
+        path: '',
+        name: '',
+        title: '',
+        url: ''
+      },
+    };
+  },
+  components: {
+    singleSelectionTree,
+    splitPane
+  },
+
+  watch: {
+    filterText(val) {
+      this.$refs.selectTree.filter(val)
+    },
+  },
+
+  created() {
+    this.getDataList();
+    this.getTreeData();
+  },
+
+
+  methods: {
+
+    filterNode(value, data) {
+      if (!value) return true
+      return data.name.indexOf(value) !== -1
+    },
+
+    checkTree(data, checked, childChecked) {
+      this.firstDataId = data.id
+      this.childData = []
+      this.getDataList();
+    },
+
+    handleCurrentChange(val) {
+      this.erpOrderId = val.row.id;
+      this.getChildList()
+    },
+
+    // 每页数
+    sizeChangeHandle(val) {
+      this.size = val
+      this.current = 1
+      this.getDataList()
+    },
+
+    //分页改变
+    currentChangeHandle({type, currentPage, pageSize}) {
+      if (type === "current") {
+        this.current = currentPage;
+        this.getDataList();
+      } else {
+        this.sizeChangeHandle(pageSize);
+      }
+    },
+
+    refresh() {
+      this.search = '';
+      this.getDataList()
+    },
+
+    selectionChangeHandle() {
+
+    },
+
+    getTreeData() {
+      this.tableData = []
+      this.appHttp({
+        url: this.appHttp.adornAppUrl('/basInventory/queryTree'),
+        method: 'get',
+        params: this.appHttp.adornParams({})
+      }).then(({data}) => {
+        if (data && data.code === 40000) {
+          this.tableData = data.list
+        } else {
+          this.tableData = []
+        }
+      })
+    },
+
+    getDataList() {
+      this.dataList = []
+      this.dataListLoading = true
+      this.appHttp({
+        url: this.appHttp.adornAppUrl('/erpOrder'),
+        method: 'get',
+        params: this.appHttp.adornParams({
+          'current': this.current,
+          'size': this.size,
+          'search': this.search,
+          'firstDataId': this.firstDataId,
+        })
+      }).then(({data}) => {
+        if (data && data.code === 40000) {
+          if (data.page !== undefined) {
+            this.dataList = data.page.records
+            this.total = data.page.total
+          } else {
+            this.dataList = []
+            this.total = 0
+          }
+        } else {
+          this.dataList = []
+        }
+        this.dataListLoading = false
+      })
+    },
+
+    getSelectedDataId(val) {
+      this.firstDataId = val
+      this.getDataList()
+    },
+
+    getSelectedDataName() {
+
+    },
+    getSelectedDataIsLeaf(val) {
+      this.isLeaf = val;
+    },
+
+    selectChange(val) {
+      this.roomId = val;
+      this.getDataList();
+    },
+
+    getChildList() {
+      this.appHttp({
+        url: this.appHttp.adornAppUrl('/planEdit/erpOrderDetail'),
+        method: 'get',
+        params: this.appHttp.adornParams({
+          'erpOrderId': this.erpOrderId,
+        })
+      }).then(({data}) => {
+        if (data && data.code === 40000) {
+          if (data.page !== undefined) {
+            this.childData = data.page.records
+          } else {
+            this.childData = []
+          }
+        } else {
+          this.childData = []
+        }
+      })
+
+      // setTimeout(() => {
+      //     row.childData = this.childData
+      //     resolve()
+      // }, 500)
+    },
+
+    progressCheckHandle(row) {
+      this.data.title = row.orderNo + ' 过程管理'
+      this.data.path = row.id + "2"
+      this.data.name = row.id + "2"
+      this.data.url = 'mes/production/progressCheck/components/ProgressCheckRouter'
+      this.$router.createDynamicRoute(this.data, {'id': row.id, 'orderState': row.orderState}, true)
+      // this.$router.push({name: 'PlanEdit', params: {workOrderId: row.id}});
+      // this.getBomTree();
+    },
+  }
+}
+</script>
+<style>
+.page {
+  position: absolute;
+  bottom: 0;
+  left: 16px;
+  width: calc(100% - 32px);
+}
+
+</style>

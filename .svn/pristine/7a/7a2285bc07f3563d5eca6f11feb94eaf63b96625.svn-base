@@ -1,0 +1,8 @@
+//@import "normalize";
+
+//平台样式
+@import "platform_style.scss";
+//平台样式 暗色
+@import "platform_style_dark.scss";
+//动画
+@import "transition.scss";

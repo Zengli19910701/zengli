@@ -1,0 +1,4096 @@
+{
+  "nprogress": [
+    "0.2.0"
+  ],
+  "vue-codemirror": [
+    "4.0.6"
+  ],
+  "font-awesome": [
+    "4.7.0"
+  ],
+  "axios": [
+    "0.18.1"
+  ],
+  "vue-splitpane": [
+    "1.0.6"
+  ],
+  "vuex": [
+    "3.6.2"
+  ],
+  "@vue/cli-plugin-babel": [
+    "3.12.1"
+  ],
+  "vue-cookie": [
+    "1.1.4"
+  ],
+  "babel-eslint": [
+    "10.1.0"
+  ],
+  "@vue/cli-plugin-eslint": [
+    "3.12.1"
+  ],
+  "babel-preset-es2015-ie": [
+    "6.7.0"
+  ],
+  "babel-polyfill": [
+    "6.26.0"
+  ],
+  "eslint-config-standard": [
+    "12.0.0"
+  ],
+  "eslint-friendly-formatter": [
+    "4.0.1"
+  ],
+  "eslint-loader": [
+    "2.2.1"
+  ],
+  "@tinymce/tinymce-vue": [
+    "3.2.8"
+  ],
+  "gulp": [
+    "4.0.2"
+  ],
+  "gulp-clean-css": [
+    "4.3.0"
+  ],
+  "eslint-plugin-standard": [
+    "4.1.0"
+  ],
+  "gulp-css-wrap": [
+    "0.1.2"
+  ],
+  "babel-preset-env": [
+    "1.7.0"
+  ],
+  "xe-ajax": [
+    "4.0.5"
+  ],
+  "diff-match-patch": [
+    "1.0.5"
+  ],
+  "less-loader": [
+    "5.0.0"
+  ],
+  "is-buffer": [
+    "2.0.5",
+    "1.1.6"
+  ],
+  "follow-redirects": [
+    "1.5.10",
+    "1.14.9"
+  ],
+  "sass-loader": [
+    "7.3.1"
+  ],
+  "vue-template-compiler": [
+    "2.6.14"
+  ],
+  "@vue/babel-preset-app": [
+    "3.12.1"
+  ],
+  "es6-promise": [
+    "4.2.8"
+  ],
+  "eslint-plugin-promise": [
+    "4.3.1"
+  ],
+  "eslint-plugin-html": [
+    "5.0.5"
+  ],
+  "globby": [
+    "9.2.0",
+    "7.1.1",
+    "6.1.0"
+  ],
+  "babel-loader": [
+    "8.2.3"
+  ],
+  "@babel/code-frame": [
+    "7.16.7"
+  ],
+  "babel-plugin-check-es2015-constants": [
+    "6.22.0"
+  ],
+  "babel-plugin-transform-es2015-arrow-functions": [
+    "6.22.0"
+  ],
+  "babel-plugin-transform-es2015-block-scoped-functions": [
+    "6.22.0"
+  ],
+  "eslint-visitor-keys": [
+    "1.3.0"
+  ],
+  "@vue/cli-shared-utils": [
+    "3.12.1"
+  ],
+  "babel-plugin-transform-es2015-block-scoping": [
+    "6.26.0"
+  ],
+  "babel-plugin-transform-es2015-computed-properties": [
+    "6.24.1"
+  ],
+  "yorkie": [
+    "2.0.0"
+  ],
+  "tiny-cookie": [
+    "1.0.1"
+  ],
+  "babel-plugin-transform-es2015-classes": [
+    "6.24.1"
+  ],
+  "babel-plugin-transform-es2015-duplicate-keys": [
+    "6.24.1"
+  ],
+  "babel-plugin-transform-es2015-function-name": [
+    "6.24.1"
+  ],
+  "babel-plugin-transform-es2015-literals": [
+    "6.22.0"
+  ],
+  "babel-plugin-transform-es2015-modules-commonjs": [
+    "6.26.2"
+  ],
+  "babel-plugin-transform-es2015-destructuring": [
+    "6.23.0"
+  ],
+  "babel-plugin-transform-es2015-for-of": [
+    "6.23.0"
+  ],
+  "babel-plugin-transform-es2015-object-super": [
+    "6.24.1"
+  ],
+  "@babel/parser": [
+    "7.17.3"
+  ],
+  "vue-pdf": [
+    "4.3.0"
+  ],
+  "babel-plugin-transform-es2015-shorthand-properties": [
+    "6.24.1"
+  ],
+  "babel-plugin-transform-es2015-spread": [
+    "6.22.0"
+  ],
+  "babel-plugin-transform-es2015-parameters": [
+    "6.24.1"
+  ],
+  "qs": [
+    "6.10.3",
+    "6.5.3",
+    "6.9.7"
+  ],
+  "@vue/cli-service": [
+    "3.12.1"
+  ],
+  "babel-plugin-transform-es2015-sticky-regex": [
+    "6.24.1"
+  ],
+  "eslint-plugin-node": [
+    "9.2.0"
+  ],
+  "vuescroll": [
+    "4.17.3"
+  ],
+  "@babel/traverse": [
+    "7.17.3"
+  ],
+  "babel-plugin-transform-es2015-template-literals": [
+    "6.22.0"
+  ],
+  "babel-plugin-transform-es2015-typeof-symbol": [
+    "6.23.0"
+  ],
+  "babel-plugin-transform-es2015-unicode-regex": [
+    "6.24.1"
+  ],
+  "@babel/core": [
+    "7.17.5"
+  ],
+  "mockjs": [
+    "1.1.0"
+  ],
+  "qrcode": [
+    "1.5.0"
+  ],
+  "babel-plugin-transform-object-assign": [
+    "6.22.0"
+  ],
+  "babel-plugin-transform-proto-to-assign": [
+    "6.26.0"
+  ],
+  "eslint-plugin-vue": [
+    "4.7.1"
+  ],
+  "babel-plugin-transform-regenerator": [
+    "6.26.0"
+  ],
+  "regenerator-runtime": [
+    "0.10.5",
+    "0.11.1",
+    "0.13.9"
+  ],
+  "chalk": [
+    "2.4.2",
+    "1.1.3",
+    "4.1.2",
+    "3.0.0"
+  ],
+  "strip-ansi": [
+    "4.0.0",
+    "3.0.1",
+    "5.2.0",
+    "6.0.1"
+  ],
+  "coalescy": [
+    "1.0.0"
+  ],
+  "extend": [
+    "3.0.2"
+  ],
+  "loader-fs-cache": [
+    "1.0.3"
+  ],
+  "object-assign": [
+    "4.1.1",
+    "3.0.0"
+  ],
+  "rimraf": [
+    "2.7.1",
+    "2.6.3"
+  ],
+  "vue-i18n": [
+    "8.27.0"
+  ],
+  "minimist": [
+    "1.2.5"
+  ],
+  "vue-grid-layout": [
+    "2.3.12"
+  ],
+  "loader-utils": [
+    "1.4.0",
+    "0.2.17",
+    "2.0.2"
+  ],
+  "text-table": [
+    "0.2.0"
+  ],
+  "glob-watcher": [
+    "5.0.5"
+  ],
+  "object-hash": [
+    "1.3.1"
+  ],
+  "plugin-error": [
+    "1.0.1"
+  ],
+  "resolve": [
+    "1.22.0"
+  ],
+  "through2": [
+    "2.0.5",
+    "3.0.1"
+  ],
+  "@babel/types": [
+    "7.17.0"
+  ],
+  "vinyl-sourcemaps-apply": [
+    "0.2.1"
+  ],
+  "vue-router": [
+    "3.5.3"
+  ],
+  "undertaker": [
+    "1.3.0"
+  ],
+  "babel-plugin-syntax-trailing-function-commas": [
+    "6.22.0"
+  ],
+  "babel-plugin-transform-async-to-generator": [
+    "6.24.1"
+  ],
+  "css-wrap": [
+    "0.1.0"
+  ],
+  "gulp-cli": [
+    "2.3.0"
+  ],
+  "babel-plugin-transform-es2015-modules-amd": [
+    "6.24.1"
+  ],
+  "babel-plugin-transform-es2015-modules-umd": [
+    "6.24.1"
+  ],
+  "babel-plugin-transform-es2015-modules-systemjs": [
+    "6.24.1"
+  ],
+  "gulp-util": [
+    "3.0.8"
+  ],
+  "babel-plugin-transform-exponentiation-operator": [
+    "6.24.1"
+  ],
+  "vinyl-fs": [
+    "3.0.3"
+  ],
+  "element-theme-chalk": [
+    "2.13.1"
+  ],
+  "browserslist": [
+    "3.2.8",
+    "4.19.3"
+  ],
+  "invariant": [
+    "2.2.4"
+  ],
+  "pify": [
+    "4.0.1",
+    "3.0.0",
+    "2.3.0"
+  ],
+  "clean-css": [
+    "4.2.3",
+    "4.2.4"
+  ],
+  "clone-deep": [
+    "4.0.1"
+  ],
+  "de-indent": [
+    "1.0.2"
+  ],
+  "vue-fullpage.js": [
+    "0.1.7"
+  ],
+  "debug": [
+    "4.3.3",
+    "3.1.0",
+    "2.6.9",
+    "3.2.7"
+  ],
+  "he": [
+    "1.2.0"
+  ],
+  "eslint-plugin-import": [
+    "2.25.4"
+  ],
+  "@babel/helper-module-imports": [
+    "7.16.7"
+  ],
+  "vue": [
+    "2.6.14"
+  ],
+  "@babel/plugin-proposal-class-properties": [
+    "7.16.7"
+  ],
+  "@babel/plugin-syntax-dynamic-import": [
+    "7.8.3"
+  ],
+  "@babel/plugin-syntax-jsx": [
+    "7.16.7"
+  ],
+  "@babel/plugin-proposal-decorators": [
+    "7.17.2"
+  ],
+  "@babel/plugin-transform-runtime": [
+    "7.17.0"
+  ],
+  "jsbarcode": [
+    "3.11.5"
+  ],
+  "@babel/preset-env": [
+    "7.3.4"
+  ],
+  "clone": [
+    "2.1.2",
+    "1.0.4"
+  ],
+  "@vue/babel-preset-jsx": [
+    "1.2.4"
+  ],
+  "babel-runtime": [
+    "6.26.0"
+  ],
+  "array-union": [
+    "1.0.2"
+  ],
+  "babel-plugin-dynamic-import-node": [
+    "2.3.3"
+  ],
+  "htmlparser2": [
+    "3.10.1",
+    "6.1.0"
+  ],
+  "babel-plugin-module-resolver": [
+    "3.2.0"
+  ],
+  "dir-glob": [
+    "2.2.2"
+  ],
+  "glob": [
+    "7.2.0",
+    "7.1.7"
+  ],
+  "neo-async": [
+    "2.6.2"
+  ],
+  "ignore": [
+    "4.0.6",
+    "3.3.10",
+    "5.2.0"
+  ],
+  "slash": [
+    "2.0.0",
+    "1.0.0"
+  ],
+  "@types/glob": [
+    "7.2.0"
+  ],
+  "@babel/highlight": [
+    "7.16.10"
+  ],
+  "semver": [
+    "5.7.1",
+    "6.3.0",
+    "5.3.0",
+    "7.0.0"
+  ],
+  "webuploader": [
+    "0.1.8"
+  ],
+  "eslint": [
+    "4.19.1",
+    "5.16.0"
+  ],
+  "execa": [
+    "0.8.0",
+    "1.0.0",
+    "3.4.0"
+  ],
+  "less": [
+    "3.13.1"
+  ],
+  "node-sass": [
+    "4.14.1"
+  ],
+  "lru-cache": [
+    "5.1.1",
+    "4.1.5"
+  ],
+  "open": [
+    "6.4.0"
+  ],
+  "ora": [
+    "3.4.0"
+  ],
+  "request-promise-native": [
+    "1.0.9"
+  ],
+  "@hapi/joi": [
+    "15.1.1"
+  ],
+  "babel-template": [
+    "6.26.0"
+  ],
+  "node-ipc": [
+    "9.2.1"
+  ],
+  "is-ci": [
+    "1.2.1"
+  ],
+  "string.prototype.padstart": [
+    "3.1.3"
+  ],
+  "request": [
+    "2.88.2"
+  ],
+  "webpack": [
+    "4.46.0"
+  ],
+  "normalize-path": [
+    "1.0.0",
+    "3.0.0",
+    "2.1.1"
+  ],
+  "fast-glob": [
+    "2.2.7"
+  ],
+  "sass": [
+    "1.49.8"
+  ],
+  "strip-indent": [
+    "2.0.0",
+    "1.0.1"
+  ],
+  "babel-types": [
+    "6.26.0"
+  ],
+  "babel-helper-optimise-call-expression": [
+    "6.24.1"
+  ],
+  "babel-helper-function-name": [
+    "6.24.1"
+  ],
+  "babel-helper-replace-supers": [
+    "6.24.1"
+  ],
+  "babel-messages": [
+    "6.23.0"
+  ],
+  "find-cache-dir": [
+    "0.1.1",
+    "3.3.2",
+    "1.0.0",
+    "2.1.0"
+  ],
+  "babel-helper-define-map": [
+    "6.26.0"
+  ],
+  "make-dir": [
+    "2.1.0",
+    "3.1.0",
+    "1.3.0"
+  ],
+  "babel-plugin-transform-strict-mode": [
+    "6.24.1"
+  ],
+  "schema-utils": [
+    "1.0.0",
+    "2.7.1",
+    "0.4.7",
+    "3.1.1"
+  ],
+  "babel-helper-get-function-arity": [
+    "6.24.1"
+  ],
+  "babel-helper-call-delegate": [
+    "6.24.1"
+  ],
+  "@intervolga/optimize-cssnano-plugin": [
+    "1.0.6"
+  ],
+  "side-channel": [
+    "1.0.4"
+  ],
+  "@vue/cli-overlay": [
+    "3.12.1"
+  ],
+  "@babel/runtime": [
+    "7.17.2"
+  ],
+  "@vue/web-component-wrapper": [
+    "1.3.0"
+  ],
+  "address": [
+    "1.1.2"
+  ],
+  "@vue/preload-webpack-plugin": [
+    "1.1.2"
+  ],
+  "acorn-walk": [
+    "6.2.0",
+    "7.2.0"
+  ],
+  "case-sensitive-paths-webpack-plugin": [
+    "2.4.0"
+  ],
+  "cache-loader": [
+    "2.0.1"
+  ],
+  "cliui": [
+    "5.0.0",
+    "3.2.0",
+    "7.0.4",
+    "6.0.0"
+  ],
+  "babel-traverse": [
+    "6.26.0"
+  ],
+  "current-script-polyfill": [
+    "1.0.0"
+  ],
+  "cssnano": [
+    "4.1.11"
+  ],
+  "escape-string-regexp": [
+    "1.0.5"
+  ],
+  "acorn": [
+    "6.4.2",
+    "7.4.1",
+    "5.7.4",
+    "3.3.0"
+  ],
+  "cli-highlight": [
+    "2.1.11"
+  ],
+  "copy-webpack-plugin": [
+    "4.6.0"
+  ],
+  "dotenv-expand": [
+    "5.1.0"
+  ],
+  "file-loader": [
+    "3.0.1"
+  ],
+  "css-loader": [
+    "1.0.1"
+  ],
+  "dotenv": [
+    "7.0.0"
+  ],
+  "lodash.defaultsdeep": [
+    "4.6.1"
+  ],
+  "lodash.mapvalues": [
+    "4.6.0"
+  ],
+  "lodash.transform": [
+    "4.6.0"
+  ],
+  "hash-sum": [
+    "1.0.2"
+  ],
+  "default-gateway": [
+    "5.0.5",
+    "4.2.0"
+  ],
+  "read-pkg": [
+    "5.2.0",
+    "1.1.0"
+  ],
+  "portfinder": [
+    "1.0.28"
+  ],
+  "source-map-url": [
+    "0.4.1"
+  ],
+  "ssri": [
+    "6.0.2",
+    "5.3.0"
+  ],
+  "clipboardy": [
+    "2.3.0"
+  ],
+  "html-webpack-plugin": [
+    "3.2.0"
+  ],
+  "postcss-loader": [
+    "3.0.0"
+  ],
+  "mini-css-extract-plugin": [
+    "0.8.2"
+  ],
+  "terser-webpack-plugin": [
+    "1.4.5"
+  ],
+  "thread-loader": [
+    "2.1.3"
+  ],
+  "babel-helper-regex": [
+    "6.26.0"
+  ],
+  "@babel/helper-environment-visitor": [
+    "7.16.7"
+  ],
+  "@babel/helper-function-name": [
+    "7.16.7"
+  ],
+  "dayjs": [
+    "1.10.7"
+  ],
+  "@babel/helper-split-export-declaration": [
+    "7.16.7"
+  ],
+  "xe-utils": [
+    "3.5.4"
+  ],
+  "globals": [
+    "9.18.0",
+    "11.12.0"
+  ],
+  "regexpu-core": [
+    "2.0.0",
+    "5.0.1"
+  ],
+  "@babel/helper-hoist-variables": [
+    "7.16.7"
+  ],
+  "string.prototype.padend": [
+    "3.1.3"
+  ],
+  "eslint-utils": [
+    "1.4.3"
+  ],
+  "convert-source-map": [
+    "1.8.0"
+  ],
+  "webpack-chain": [
+    "4.12.1"
+  ],
+  "@babel/helper-module-transforms": [
+    "7.17.6"
+  ],
+  "webpack-merge": [
+    "4.2.2"
+  ],
+  "ansi-styles": [
+    "2.2.1",
+    "3.2.1",
+    "4.3.0"
+  ],
+  "ansi-regex": [
+    "2.1.1",
+    "3.0.0",
+    "4.1.0",
+    "5.0.1"
+  ],
+  "supports-color": [
+    "2.0.0",
+    "5.5.0",
+    "7.2.0",
+    "6.1.0"
+  ],
+  "gensync": [
+    "1.0.0-beta.2"
+  ],
+  "@babel/helper-compilation-targets": [
+    "7.16.7"
+  ],
+  "mkdirp": [
+    "0.5.5"
+  ],
+  "@babel/template": [
+    "7.16.7"
+  ],
+  "emojis-list": [
+    "3.0.0",
+    "2.1.0"
+  ],
+  "@ampproject/remapping": [
+    "2.1.2"
+  ],
+  "url-loader": [
+    "1.1.2"
+  ],
+  "anymatch": [
+    "2.0.0",
+    "3.1.2"
+  ],
+  "big.js": [
+    "5.2.2",
+    "3.2.0"
+  ],
+  "is-negated-glob": [
+    "1.0.0"
+  ],
+  "@babel/helpers": [
+    "7.17.2"
+  ],
+  "json5": [
+    "1.0.1",
+    "0.5.1",
+    "2.2.0"
+  ],
+  "arr-diff": [
+    "4.0.0"
+  ],
+  "async-done": [
+    "1.3.2"
+  ],
+  "arr-union": [
+    "3.1.0"
+  ],
+  "extend-shallow": [
+    "3.0.2",
+    "2.0.1"
+  ],
+  "path-parse": [
+    "1.0.7"
+  ],
+  "ansi-colors": [
+    "1.1.0",
+    "3.2.4"
+  ],
+  "fs-extra": [
+    "7.0.1"
+  ],
+  "@interactjs/interactjs": [
+    "1.10.11"
+  ],
+  "object.defaults": [
+    "1.1.0"
+  ],
+  "vue-eslint-parser": [
+    "2.0.3"
+  ],
+  "to-fast-properties": [
+    "1.0.3",
+    "2.0.0"
+  ],
+  "arr-flatten": [
+    "1.1.0"
+  ],
+  "collection-map": [
+    "1.0.0"
+  ],
+  "chokidar": [
+    "2.1.8",
+    "3.5.3"
+  ],
+  "@babel/generator": [
+    "7.17.3"
+  ],
+  "undertaker-registry": [
+    "1.0.1"
+  ],
+  "last-run": [
+    "1.1.1"
+  ],
+  "xtend": [
+    "4.0.2"
+  ],
+  "css-parse": [
+    "2.0.0"
+  ],
+  "fast-levenshtein": [
+    "1.1.4",
+    "2.0.6"
+  ],
+  "babel-plugin-syntax-async-functions": [
+    "6.13.0"
+  ],
+  "just-debounce": [
+    "1.1.0"
+  ],
+  "@babel/helper-validator-identifier": [
+    "7.16.7"
+  ],
+  "object.reduce": [
+    "1.0.1"
+  ],
+  "is-core-module": [
+    "2.8.1"
+  ],
+  "css-stringify": [
+    "2.0.0"
+  ],
+  "vue-loader": [
+    "15.9.8"
+  ],
+  "babel-helper-remap-async-to-generator": [
+    "6.24.1"
+  ],
+  "array-sort": [
+    "1.0.0"
+  ],
+  "concat-stream": [
+    "1.6.2"
+  ],
+  "arr-map": [
+    "2.0.2"
+  ],
+  "copy-props": [
+    "2.0.5"
+  ],
+  "fancy-log": [
+    "1.3.3"
+  ],
+  "supports-preserve-symlinks-flag": [
+    "1.0.0"
+  ],
+  "bach": [
+    "1.2.0"
+  ],
+  "gulplog": [
+    "1.0.0"
+  ],
+  "isobject": [
+    "3.0.1",
+    "2.1.0"
+  ],
+  "regenerator-transform": [
+    "0.10.1",
+    "0.14.5"
+  ],
+  "array-differ": [
+    "1.0.0"
+  ],
+  "mute-stdout": [
+    "1.0.1"
+  ],
+  "color-support": [
+    "1.1.3"
+  ],
+  "replace-homedir": [
+    "1.0.0"
+  ],
+  "semver-greatest-satisfied-range": [
+    "1.1.0"
+  ],
+  "array-uniq": [
+    "1.0.3"
+  ],
+  "babel-helper-hoist-variables": [
+    "6.24.1"
+  ],
+  "interpret": [
+    "1.4.0"
+  ],
+  "beeper": [
+    "1.1.1"
+  ],
+  "deepmerge": [
+    "0.2.10",
+    "1.5.2"
+  ],
+  "v8flags": [
+    "3.2.0"
+  ],
+  "has-gulplog": [
+    "0.1.0"
+  ],
+  "lodash._reevaluate": [
+    "3.0.0"
+  ],
+  "lodash._reescape": [
+    "3.0.0"
+  ],
+  "lodash._reinterpolate": [
+    "3.0.0"
+  ],
+  "lodash.template": [
+    "3.6.2"
+  ],
+  "pretty-hrtime": [
+    "1.0.3"
+  ],
+  "matchdep": [
+    "2.0.0"
+  ],
+  "archy": [
+    "1.0.0"
+  ],
+  "babel-plugin-syntax-exponentiation-operator": [
+    "6.13.0"
+  ],
+  "babel-helper-builder-binary-assignment-operator-visitor": [
+    "6.24.1"
+  ],
+  "lead": [
+    "1.0.0"
+  ],
+  "is-valid-glob": [
+    "1.0.0"
+  ],
+  "fs-mkdirp-stream": [
+    "1.0.0"
+  ],
+  "remove-bom-buffer": [
+    "3.0.0"
+  ],
+  "glob-stream": [
+    "6.1.0"
+  ],
+  "resolve-options": [
+    "1.1.0"
+  ],
+  "remove-bom-stream": [
+    "1.2.0"
+  ],
+  "to-through": [
+    "2.0.0"
+  ],
+  "replace-ext": [
+    "0.0.1",
+    "1.0.1"
+  ],
+  "vinyl": [
+    "2.2.1",
+    "0.5.3"
+  ],
+  "has-ansi": [
+    "2.0.0"
+  ],
+  "pumpify": [
+    "1.5.1"
+  ],
+  "value-or-function": [
+    "3.0.0"
+  ],
+  "@interactjs/dev-tools": [
+    "1.10.11"
+  ],
+  "multipipe": [
+    "0.1.2"
+  ],
+  "liftoff": [
+    "3.1.0"
+  ],
+  "shallow-clone": [
+    "3.0.1"
+  ],
+  "dateformat": [
+    "2.2.0"
+  ],
+  "is-plain-object": [
+    "2.0.4",
+    "5.0.0"
+  ],
+  "es6-weak-map": [
+    "2.0.3"
+  ],
+  "kind-of": [
+    "5.1.0",
+    "6.0.3",
+    "3.2.2",
+    "4.0.0"
+  ],
+  "vinyl-sourcemap": [
+    "1.1.0"
+  ],
+  "ms": [
+    "2.0.0",
+    "2.1.2",
+    "2.1.3"
+  ],
+  "eslint-import-resolver-node": [
+    "0.3.6"
+  ],
+  "node-releases": [
+    "2.0.2"
+  ],
+  "picocolors": [
+    "1.0.0",
+    "0.2.1"
+  ],
+  "is-glob": [
+    "4.0.3",
+    "3.1.0"
+  ],
+  "escalade": [
+    "3.1.1"
+  ],
+  "loose-envify": [
+    "1.4.0"
+  ],
+  "@interactjs/auto-start": [
+    "1.10.11"
+  ],
+  "has": [
+    "1.0.3"
+  ],
+  "readable-stream": [
+    "2.3.7",
+    "3.6.0",
+    "1.1.14"
+  ],
+  "@babel/plugin-syntax-decorators": [
+    "7.17.0"
+  ],
+  "@babel/helper-plugin-utils": [
+    "7.16.7"
+  ],
+  "@babel/helper-replace-supers": [
+    "7.16.7"
+  ],
+  "@babel/plugin-proposal-json-strings": [
+    "7.16.7"
+  ],
+  "@babel/plugin-syntax-async-generators": [
+    "7.8.4"
+  ],
+  "@babel/plugin-syntax-json-strings": [
+    "7.8.3"
+  ],
+  "@babel/plugin-proposal-optional-catch-binding": [
+    "7.16.7"
+  ],
+  "@babel/plugin-proposal-unicode-property-regex": [
+    "7.16.7"
+  ],
+  "@babel/plugin-syntax-object-rest-spread": [
+    "7.8.3"
+  ],
+  "charcodes": [
+    "0.2.0"
+  ],
+  "babel-plugin-polyfill-regenerator": [
+    "0.3.1"
+  ],
+  "@babel/plugin-proposal-async-generator-functions": [
+    "7.16.8"
+  ],
+  "autoprefixer": [
+    "9.8.8"
+  ],
+  "doctrine": [
+    "2.1.0",
+    "3.0.0"
+  ],
+  "source-map": [
+    "0.5.7",
+    "0.6.1",
+    "0.4.4"
+  ],
+  "@babel/plugin-proposal-object-rest-spread": [
+    "7.17.3"
+  ],
+  "@babel/helper-create-class-features-plugin": [
+    "7.17.6"
+  ],
+  "webpack-bundle-analyzer": [
+    "3.9.0"
+  ],
+  "babel-plugin-polyfill-corejs2": [
+    "0.3.1"
+  ],
+  "yargs": [
+    "7.1.2",
+    "16.2.0",
+    "13.3.2",
+    "15.4.1"
+  ],
+  "@babel/plugin-syntax-optional-catch-binding": [
+    "7.8.3"
+  ],
+  "@babel/plugin-transform-computed-properties": [
+    "7.16.7"
+  ],
+  "@babel/plugin-transform-dotall-regex": [
+    "7.16.7"
+  ],
+  "@babel/plugin-transform-arrow-functions": [
+    "7.16.7"
+  ],
+  "@babel/plugin-transform-destructuring": [
+    "7.17.3"
+  ],
+  "@babel/plugin-transform-async-to-generator": [
+    "7.16.8"
+  ],
+  "@babel/plugin-transform-block-scoped-functions": [
+    "7.16.7"
+  ],
+  "@babel/plugin-transform-literals": [
+    "7.16.7"
+  ],
+  "@babel/plugin-transform-exponentiation-operator": [
+    "7.16.7"
+  ],
+  "@babel/plugin-transform-function-name": [
+    "7.16.7"
+  ],
+  "@babel/plugin-transform-modules-amd": [
+    "7.16.7"
+  ],
+  "@babel/plugin-transform-named-capturing-groups-regex": [
+    "7.16.8"
+  ],
+  "@babel/plugin-transform-modules-umd": [
+    "7.16.7"
+  ],
+  "@babel/plugin-transform-block-scoping": [
+    "7.16.7"
+  ],
+  "@babel/plugin-transform-modules-commonjs": [
+    "7.16.8"
+  ],
+  "object.assign": [
+    "4.1.2"
+  ],
+  "@babel/plugin-transform-for-of": [
+    "7.16.7"
+  ],
+  "@babel/plugin-transform-classes": [
+    "7.16.7"
+  ],
+  "@babel/plugin-transform-new-target": [
+    "7.16.7"
+  ],
+  "array.prototype.flat": [
+    "1.2.5"
+  ],
+  "@babel/plugin-transform-regenerator": [
+    "7.16.7"
+  ],
+  "array-includes": [
+    "3.1.4"
+  ],
+  "babel-plugin-polyfill-corejs3": [
+    "0.5.2"
+  ],
+  "@babel/plugin-transform-object-super": [
+    "7.16.7"
+  ],
+  "@babel/plugin-transform-shorthand-properties": [
+    "7.16.7"
+  ],
+  "@babel/plugin-transform-sticky-regex": [
+    "7.16.7"
+  ],
+  "@babel/plugin-transform-template-literals": [
+    "7.16.7"
+  ],
+  "@babel/plugin-transform-spread": [
+    "7.16.7"
+  ],
+  "@vue/babel-helper-vue-jsx-merge-props": [
+    "1.2.1"
+  ],
+  "@vue/babel-plugin-transform-vue-jsx": [
+    "1.2.1"
+  ],
+  "@vue/babel-sugar-composition-api-inject-h": [
+    "1.2.1"
+  ],
+  "object.values": [
+    "1.1.5"
+  ],
+  "@vue/babel-sugar-functional-vue": [
+    "1.2.2"
+  ],
+  "@vue/babel-sugar-inject-h": [
+    "1.2.2"
+  ],
+  "@vue/babel-sugar-composition-api-render-instance": [
+    "1.2.4"
+  ],
+  "@babel/plugin-transform-duplicate-keys": [
+    "7.16.7"
+  ],
+  "@babel/plugin-transform-typeof-symbol": [
+    "7.16.7"
+  ],
+  "@babel/plugin-transform-modules-systemjs": [
+    "7.16.7"
+  ],
+  "@babel/plugin-transform-unicode-regex": [
+    "7.16.7"
+  ],
+  "electron-to-chromium": [
+    "1.4.71"
+  ],
+  "@vue/babel-sugar-v-model": [
+    "1.2.3"
+  ],
+  "@vue/babel-sugar-v-on": [
+    "1.2.3"
+  ],
+  "@babel/plugin-transform-parameters": [
+    "7.16.7"
+  ],
+  "domelementtype": [
+    "1.3.1",
+    "2.2.0"
+  ],
+  "js-levenshtein": [
+    "1.1.6"
+  ],
+  "inherits": [
+    "2.0.4",
+    "2.0.3",
+    "2.0.1"
+  ],
+  "path-type": [
+    "3.0.0",
+    "1.1.0"
+  ],
+  "pkg-up": [
+    "2.0.0"
+  ],
+  "inflight": [
+    "1.0.6"
+  ],
+  "path-is-absolute": [
+    "1.0.1"
+  ],
+  "@types/minimatch": [
+    "3.0.5"
+  ],
+  "fs.realpath": [
+    "1.0.0"
+  ],
+  "commander": [
+    "2.20.3",
+    "2.17.1",
+    "9.0.0",
+    "2.19.0"
+  ],
+  "find-babel-config": [
+    "1.2.0"
+  ],
+  "js-tokens": [
+    "4.0.0",
+    "3.0.2"
+  ],
+  "@interactjs/actions": [
+    "1.10.11"
+  ],
+  "babel-code-frame": [
+    "6.26.0"
+  ],
+  "file-entry-cache": [
+    "2.0.0",
+    "5.0.1"
+  ],
+  "jquery": [
+    "3.6.0"
+  ],
+  "is-resolvable": [
+    "1.1.0"
+  ],
+  "natural-compare": [
+    "1.4.0"
+  ],
+  "imurmurhash": [
+    "0.1.4"
+  ],
+  "path-is-inside": [
+    "1.0.2"
+  ],
+  "esutils": [
+    "2.0.3"
+  ],
+  "cross-spawn": [
+    "6.0.5",
+    "7.0.3",
+    "3.0.1",
+    "5.1.0"
+  ],
+  "require-uncached": [
+    "1.0.3"
+  ],
+  "once": [
+    "1.4.0"
+  ],
+  "pluralize": [
+    "7.0.0"
+  ],
+  "strip-json-comments": [
+    "2.0.1"
+  ],
+  "functional-red-black-tree": [
+    "1.0.1"
+  ],
+  "entities": [
+    "1.1.2",
+    "2.2.0"
+  ],
+  "reselect": [
+    "3.0.1"
+  ],
+  "domutils": [
+    "1.7.0",
+    "2.8.0"
+  ],
+  "is-stream": [
+    "1.1.0",
+    "2.0.1"
+  ],
+  "levn": [
+    "0.3.0"
+  ],
+  "npm-run-path": [
+    "2.0.2",
+    "4.0.1"
+  ],
+  "espree": [
+    "5.0.1",
+    "3.5.4"
+  ],
+  "strip-eof": [
+    "1.0.0"
+  ],
+  "p-finally": [
+    "1.0.0",
+    "2.0.1"
+  ],
+  "optionator": [
+    "0.8.3"
+  ],
+  "get-stream": [
+    "3.0.0",
+    "4.1.0",
+    "5.2.0"
+  ],
+  "progress": [
+    "2.0.3"
+  ],
+  "eslint-scope": [
+    "3.7.3",
+    "4.0.3"
+  ],
+  "get-stdin": [
+    "4.0.1"
+  ],
+  "gaze": [
+    "1.1.3"
+  ],
+  "meow": [
+    "3.7.0"
+  ],
+  "is-wsl": [
+    "1.1.0",
+    "2.2.0"
+  ],
+  "true-case-path": [
+    "1.0.3"
+  ],
+  "npmlog": [
+    "4.1.2"
+  ],
+  "cli-cursor": [
+    "2.1.0"
+  ],
+  "yallist": [
+    "3.1.1",
+    "2.1.2"
+  ],
+  "sass-graph": [
+    "2.2.5"
+  ],
+  "import-fresh": [
+    "3.3.0",
+    "2.0.0"
+  ],
+  "errno": [
+    "0.1.8"
+  ],
+  "async-foreach": [
+    "0.1.3"
+  ],
+  "json-stable-stringify-without-jsonify": [
+    "1.0.1"
+  ],
+  "log-symbols": [
+    "2.2.0"
+  ],
+  "launch-editor": [
+    "2.3.0"
+  ],
+  "stealthy-require": [
+    "1.1.1"
+  ],
+  "in-publish": [
+    "2.0.1"
+  ],
+  "cli-spinners": [
+    "2.6.1"
+  ],
+  "@hapi/bourne": [
+    "1.3.2"
+  ],
+  "mime": [
+    "1.6.0",
+    "2.6.0"
+  ],
+  "stdout-stream": [
+    "1.4.1"
+  ],
+  "@hapi/topo": [
+    "3.1.6"
+  ],
+  "tslib": [
+    "1.14.1"
+  ],
+  "aws-sign2": [
+    "0.7.0"
+  ],
+  "js-message": [
+    "1.0.7"
+  ],
+  "ci-info": [
+    "1.6.0"
+  ],
+  "forever-agent": [
+    "0.6.1"
+  ],
+  "js-queue": [
+    "2.0.2"
+  ],
+  "wcwidth": [
+    "1.0.1"
+  ],
+  "caseless": [
+    "0.12.0"
+  ],
+  "request-promise-core": [
+    "1.1.4"
+  ],
+  "combined-stream": [
+    "1.0.8"
+  ],
+  "oauth-sign": [
+    "0.9.0"
+  ],
+  "native-request": [
+    "1.1.0"
+  ],
+  "tunnel-agent": [
+    "0.6.0"
+  ],
+  "is-typedarray": [
+    "1.0.0"
+  ],
+  "har-validator": [
+    "5.1.5"
+  ],
+  "esquery": [
+    "1.4.0"
+  ],
+  "aws4": [
+    "1.11.0"
+  ],
+  "safe-buffer": [
+    "5.1.2",
+    "5.2.1"
+  ],
+  "tough-cookie": [
+    "2.5.0"
+  ],
+  "event-pubsub": [
+    "4.3.0"
+  ],
+  "regexpp": [
+    "1.1.0",
+    "2.0.1"
+  ],
+  "inquirer": [
+    "3.3.0",
+    "6.5.2"
+  ],
+  "image-size": [
+    "0.5.5"
+  ],
+  "define-properties": [
+    "1.1.3"
+  ],
+  "isstream": [
+    "0.1.2"
+  ],
+  "eslint-plugin-es": [
+    "1.4.1"
+  ],
+  "json-parse-better-errors": [
+    "1.0.2"
+  ],
+  "babylon": [
+    "6.18.0"
+  ],
+  "form-data": [
+    "2.3.3"
+  ],
+  "domhandler": [
+    "2.4.2",
+    "4.3.0"
+  ],
+  "@hapi/address": [
+    "2.1.4"
+  ],
+  "call-bind": [
+    "1.0.2"
+  ],
+  "json-stringify-safe": [
+    "5.0.1"
+  ],
+  "memory-fs": [
+    "0.4.1",
+    "0.5.0"
+  ],
+  "@webassemblyjs/helper-module-context": [
+    "1.9.0"
+  ],
+  "loader-runner": [
+    "2.4.0"
+  ],
+  "glob-parent": [
+    "3.1.0",
+    "5.1.2"
+  ],
+  "chrome-trace-event": [
+    "1.0.3"
+  ],
+  "merge2": [
+    "1.4.1"
+  ],
+  "@webassemblyjs/wasm-edit": [
+    "1.9.0"
+  ],
+  "http-signature": [
+    "1.2.0"
+  ],
+  "watchpack": [
+    "1.7.5"
+  ],
+  "@interactjs/modifiers": [
+    "1.10.11"
+  ],
+  "@types/json-schema": [
+    "7.0.9"
+  ],
+  "pkg-dir": [
+    "1.0.0",
+    "2.0.0",
+    "3.0.0",
+    "4.2.0"
+  ],
+  "commondir": [
+    "1.0.1"
+  ],
+  "cssnano-preset-default": [
+    "4.0.8"
+  ],
+  "@webassemblyjs/wasm-parser": [
+    "1.9.0"
+  ],
+  "string-width": [
+    "3.1.0",
+    "1.0.2",
+    "4.2.3",
+    "2.1.1"
+  ],
+  "wrap-ansi": [
+    "2.1.0",
+    "5.1.0",
+    "7.0.0",
+    "6.2.0"
+  ],
+  "micromatch": [
+    "3.1.10"
+  ],
+  "babel-plugin-syntax-dynamic-import": [
+    "6.18.0"
+  ],
+  "ajv-errors": [
+    "1.0.1"
+  ],
+  "launch-editor-middleware": [
+    "2.3.0"
+  ],
+  "parse5-htmlparser2-tree-adapter": [
+    "6.0.1"
+  ],
+  "p-limit": [
+    "1.3.0",
+    "2.3.0"
+  ],
+  "table": [
+    "4.0.2",
+    "5.4.6"
+  ],
+  "postcss-modules-scope": [
+    "1.1.0"
+  ],
+  "@nodelib/fs.stat": [
+    "1.1.3"
+  ],
+  "performance-now": [
+    "2.1.0"
+  ],
+  "node-libs-browser": [
+    "2.2.1"
+  ],
+  "postcss-modules-extract-imports": [
+    "1.2.1"
+  ],
+  "raw-loader": [
+    "4.0.2"
+  ],
+  "postcss-modules-local-by-default": [
+    "1.2.0"
+  ],
+  "get-intrinsic": [
+    "1.1.1"
+  ],
+  "icss-utils": [
+    "2.1.0"
+  ],
+  "webpack-sources": [
+    "1.4.3"
+  ],
+  "worker-loader": [
+    "2.0.0"
+  ],
+  "cosmiconfig": [
+    "5.2.1"
+  ],
+  "uuid": [
+    "3.4.0",
+    "8.3.2"
+  ],
+  "parse-json": [
+    "5.2.0",
+    "4.0.0",
+    "2.2.0"
+  ],
+  "postcss-value-parser": [
+    "3.3.1",
+    "4.2.0"
+  ],
+  "@mrmlnc/readdir-enhanced": [
+    "2.2.1"
+  ],
+  "tapable": [
+    "1.1.3"
+  ],
+  "mz": [
+    "2.7.0"
+  ],
+  "figgy-pudding": [
+    "3.5.2"
+  ],
+  "@types/normalize-package-data": [
+    "2.4.1"
+  ],
+  "serialize-javascript": [
+    "1.9.1",
+    "4.0.0"
+  ],
+  "js-yaml": [
+    "3.14.1"
+  ],
+  "@hapi/hoek": [
+    "8.5.1"
+  ],
+  "source-list-map": [
+    "2.0.1"
+  ],
+  "arch": [
+    "2.2.0"
+  ],
+  "minimatch": [
+    "3.1.2",
+    "3.0.8"
+  ],
+  "normalize-package-data": [
+    "2.5.0"
+  ],
+  "normalize-url": [
+    "1.9.1",
+    "3.3.0"
+  ],
+  "@soda/friendly-errors-webpack-plugin": [
+    "1.8.1"
+  ],
+  "css-selector-tokenizer": [
+    "0.7.3"
+  ],
+  "html-minifier": [
+    "3.5.21"
+  ],
+  "vue-resize-sensor": [
+    "2.0.0"
+  ],
+  "type-fest": [
+    "0.6.0"
+  ],
+  "@babel/helper-get-function-arity": [
+    "7.16.7"
+  ],
+  "postcss-load-config": [
+    "2.1.2"
+  ],
+  "postcss-modules-values": [
+    "1.3.0"
+  ],
+  "regjsgen": [
+    "0.2.0",
+    "0.6.0"
+  ],
+  "util.promisify": [
+    "1.0.0",
+    "1.0.1"
+  ],
+  "regenerate": [
+    "1.4.2"
+  ],
+  "merge-stream": [
+    "2.0.0"
+  ],
+  "ajv-keywords": [
+    "3.5.2",
+    "2.1.1"
+  ],
+  "encode-utf8": [
+    "1.0.3"
+  ],
+  "onetime": [
+    "5.1.2",
+    "2.0.1"
+  ],
+  "cacache": [
+    "10.0.4",
+    "12.0.4"
+  ],
+  "regjsparser": [
+    "0.1.5",
+    "0.8.4"
+  ],
+  "strip-final-newline": [
+    "2.0.0"
+  ],
+  "@babel/helper-simple-access": [
+    "7.16.7"
+  ],
+  "pretty-error": [
+    "2.1.2"
+  ],
+  "has-flag": [
+    "3.0.0",
+    "4.0.0"
+  ],
+  "javascript-stringify": [
+    "1.6.0"
+  ],
+  "@webassemblyjs/ast": [
+    "1.9.0"
+  ],
+  "stream-exhaust": [
+    "1.0.2"
+  ],
+  "process-nextick-args": [
+    "2.0.1"
+  ],
+  "end-of-stream": [
+    "1.4.4"
+  ],
+  "assign-symbols": [
+    "1.0.0"
+  ],
+  "ansi-wrap": [
+    "0.1.0"
+  ],
+  "is-extendable": [
+    "1.0.1",
+    "0.1.1"
+  ],
+  "color-convert": [
+    "1.9.3",
+    "2.0.1"
+  ],
+  "nan": [
+    "2.15.0"
+  ],
+  "@babel/helper-validator-option": [
+    "7.16.7"
+  ],
+  "dijkstrajs": [
+    "1.0.2"
+  ],
+  "human-signals": [
+    "1.1.1"
+  ],
+  "universalify": [
+    "0.1.2"
+  ],
+  "worker-farm": [
+    "1.7.0"
+  ],
+  "parse5": [
+    "5.1.1",
+    "6.0.1"
+  ],
+  "toposort": [
+    "1.0.7"
+  ],
+  "postcss": [
+    "7.0.39",
+    "6.0.23"
+  ],
+  "jsonfile": [
+    "4.0.0"
+  ],
+  "enhanced-resolve": [
+    "4.5.0"
+  ],
+  "array-each": [
+    "1.0.1"
+  ],
+  "@jridgewell/trace-mapping": [
+    "0.3.4"
+  ],
+  "async-each": [
+    "1.0.3"
+  ],
+  "@babel/compat-data": [
+    "7.17.0"
+  ],
+  "array-slice": [
+    "1.1.0"
+  ],
+  "for-own": [
+    "1.0.0"
+  ],
+  "is-binary-path": [
+    "1.0.1",
+    "2.1.0"
+  ],
+  "make-iterator": [
+    "1.0.1"
+  ],
+  "@interactjs/offset": [
+    "1.10.11"
+  ],
+  "readdirp": [
+    "2.2.1",
+    "3.6.0"
+  ],
+  "upath": [
+    "1.2.0"
+  ],
+  "@interactjs/auto-scroll": [
+    "1.10.11"
+  ],
+  "@interactjs/interact": [
+    "1.10.11"
+  ],
+  "@interactjs/reflow": [
+    "1.10.11"
+  ],
+  "braces": [
+    "2.3.2",
+    "3.0.2"
+  ],
+  "@vue/component-compiler-utils": [
+    "3.3.0"
+  ],
+  "default-resolution": [
+    "2.0.0"
+  ],
+  "get-value": [
+    "2.0.6"
+  ],
+  "default-compare": [
+    "1.0.0"
+  ],
+  "vue-hot-reload-api": [
+    "2.3.4"
+  ],
+  "jsesc": [
+    "0.5.0",
+    "2.5.2"
+  ],
+  "@interactjs/inertia": [
+    "1.10.11"
+  ],
+  "buffer-from": [
+    "1.1.2"
+  ],
+  "each-props": [
+    "1.3.2"
+  ],
+  "ansi-gray": [
+    "0.1.1"
+  ],
+  "parse-node-version": [
+    "1.0.1"
+  ],
+  "time-stamp": [
+    "1.1.0"
+  ],
+  "terser": [
+    "4.8.0"
+  ],
+  "typedarray": [
+    "0.0.6"
+  ],
+  "css": [
+    "2.2.4"
+  ],
+  "glogg": [
+    "1.0.2"
+  ],
+  "private": [
+    "0.1.8"
+  ],
+  "is-absolute": [
+    "1.0.0"
+  ],
+  "arr-filter": [
+    "1.1.2"
+  ],
+  "async-settle": [
+    "1.0.0"
+  ],
+  "array-last": [
+    "1.3.0"
+  ],
+  "remove-trailing-separator": [
+    "1.1.0"
+  ],
+  "homedir-polyfill": [
+    "1.0.3"
+  ],
+  "graceful-fs": [
+    "4.2.9"
+  ],
+  "vue-style-loader": [
+    "4.1.3"
+  ],
+  "sparkles": [
+    "1.0.1"
+  ],
+  "lodash._basecopy": [
+    "3.0.1"
+  ],
+  "now-and-later": [
+    "2.0.1"
+  ],
+  "lodash._basetostring": [
+    "3.0.1"
+  ],
+  "array-initial": [
+    "1.1.0"
+  ],
+  "@interactjs/pointer-events": [
+    "1.10.11"
+  ],
+  "lodash._basevalues": [
+    "3.0.0"
+  ],
+  "lodash.escape": [
+    "3.2.0"
+  ],
+  "lodash._isiterateecall": [
+    "3.0.9"
+  ],
+  "findup-sync": [
+    "2.0.0",
+    "3.0.0"
+  ],
+  "lodash.keys": [
+    "3.1.2"
+  ],
+  "lodash.templatesettings": [
+    "3.1.1"
+  ],
+  "lodash.restparam": [
+    "3.6.1"
+  ],
+  "sver-compat": [
+    "1.5.0"
+  ],
+  "lazystream": [
+    "1.0.1"
+  ],
+  "babel-helper-explode-assignable-expression": [
+    "6.24.1"
+  ],
+  "stack-trace": [
+    "0.0.10"
+  ],
+  "flush-write-stream": [
+    "1.1.1"
+  ],
+  "element-resize-detector": [
+    "1.2.4"
+  ],
+  "is-utf8": [
+    "0.2.1"
+  ],
+  "to-absolute-glob": [
+    "2.0.2"
+  ],
+  "ordered-read-streams": [
+    "1.0.1"
+  ],
+  "unique-stream": [
+    "2.3.1"
+  ],
+  "clone-buffer": [
+    "1.0.0"
+  ],
+  "clone-stats": [
+    "0.0.1",
+    "1.0.0"
+  ],
+  "fined": [
+    "1.2.0"
+  ],
+  "cloneable-readable": [
+    "1.1.3"
+  ],
+  "pump": [
+    "2.0.1",
+    "3.0.0"
+  ],
+  "duplexify": [
+    "3.7.1"
+  ],
+  "ajv": [
+    "6.12.6",
+    "5.5.2"
+  ],
+  "webpack-dev-server": [
+    "3.11.3"
+  ],
+  "duplexer2": [
+    "0.0.2"
+  ],
+  "object.map": [
+    "1.0.1"
+  ],
+  "d": [
+    "1.0.1"
+  ],
+  "is-extglob": [
+    "2.1.1"
+  ],
+  "core-util-is": [
+    "1.0.3",
+    "1.0.2"
+  ],
+  "rechoir": [
+    "0.6.2"
+  ],
+  "append-buffer": [
+    "1.0.2"
+  ],
+  "flagged-respawn": [
+    "1.0.1"
+  ],
+  "string_decoder": [
+    "1.3.0",
+    "1.1.1",
+    "0.10.31"
+  ],
+  "@babel/helper-optimise-call-expression": [
+    "7.16.7"
+  ],
+  "util-deprecate": [
+    "1.0.2"
+  ],
+  "@babel/helper-member-expression-to-functions": [
+    "7.16.7"
+  ],
+  "normalize-range": [
+    "0.1.2"
+  ],
+  "@babel/helper-create-regexp-features-plugin": [
+    "7.17.0"
+  ],
+  "@babel/helper-annotate-as-pure": [
+    "7.16.7"
+  ],
+  "num2fraction": [
+    "1.2.2"
+  ],
+  "function-bind": [
+    "1.1.1"
+  ],
+  "@babel/helper-remap-async-to-generator": [
+    "7.16.8"
+  ],
+  "gzip-size": [
+    "5.1.1"
+  ],
+  "filesize": [
+    "3.6.1"
+  ],
+  "eslint-module-utils": [
+    "2.7.3"
+  ],
+  "opener": [
+    "1.5.2"
+  ],
+  "camelcase": [
+    "3.0.0",
+    "5.3.1",
+    "2.1.1"
+  ],
+  "decamelize": [
+    "1.2.0"
+  ],
+  "os-locale": [
+    "1.4.0"
+  ],
+  "get-caller-file": [
+    "1.0.3",
+    "2.0.5"
+  ],
+  "read-pkg-up": [
+    "1.0.1"
+  ],
+  "ejs": [
+    "2.7.4"
+  ],
+  "pngjs": [
+    "5.0.0"
+  ],
+  "es6-iterator": [
+    "2.0.3"
+  ],
+  "require-main-filename": [
+    "2.0.0",
+    "1.0.1"
+  ],
+  "require-directory": [
+    "2.1.1"
+  ],
+  "set-blocking": [
+    "2.0.0"
+  ],
+  "which-module": [
+    "2.0.0",
+    "1.0.0"
+  ],
+  "y18n": [
+    "3.2.2",
+    "4.0.3",
+    "5.0.8"
+  ],
+  "lodash.kebabcase": [
+    "4.1.1"
+  ],
+  "@babel/helper-skip-transparent-expression-wrappers": [
+    "7.16.0"
+  ],
+  "es6-symbol": [
+    "3.1.3"
+  ],
+  "svg-tags": [
+    "1.0.0"
+  ],
+  "@interactjs/core": [
+    "1.10.11"
+  ],
+  "isarray": [
+    "1.0.0",
+    "0.0.1"
+  ],
+  "find-up": [
+    "1.1.2",
+    "2.1.0",
+    "3.0.0",
+    "4.1.0"
+  ],
+  "yargs-parser": [
+    "5.0.1",
+    "13.1.2",
+    "20.2.9",
+    "18.1.3"
+  ],
+  "wrappy": [
+    "1.0.2"
+  ],
+  "path-exists": [
+    "3.0.0",
+    "2.1.0",
+    "4.0.0"
+  ],
+  "@babel/helper-builder-binary-assignment-operator-visitor": [
+    "7.16.7"
+  ],
+  "caller-path": [
+    "0.1.0",
+    "2.0.0"
+  ],
+  "path-key": [
+    "2.0.1",
+    "3.1.1"
+  ],
+  "shebang-command": [
+    "2.0.0",
+    "1.2.0"
+  ],
+  "resolve-from": [
+    "1.0.1",
+    "3.0.0",
+    "4.0.0"
+  ],
+  "nice-try": [
+    "1.0.5"
+  ],
+  "signal-exit": [
+    "3.0.7"
+  ],
+  "map-obj": [
+    "1.0.1"
+  ],
+  "trim-newlines": [
+    "1.0.0"
+  ],
+  "redent": [
+    "1.0.0"
+  ],
+  "globule": [
+    "1.3.3"
+  ],
+  "which": [
+    "2.0.2",
+    "1.3.1"
+  ],
+  "word-wrap": [
+    "1.2.3"
+  ],
+  "flat-cache": [
+    "2.0.1",
+    "1.3.4"
+  ],
+  "dom-serializer": [
+    "0.2.2",
+    "1.3.2"
+  ],
+  "esrecurse": [
+    "4.3.0"
+  ],
+  "@babel/helper-define-polyfill-provider": [
+    "0.3.1"
+  ],
+  "is-string": [
+    "1.0.7"
+  ],
+  "type-check": [
+    "0.3.2"
+  ],
+  "acorn-jsx": [
+    "3.0.1",
+    "5.3.2"
+  ],
+  "object-keys": [
+    "1.1.1"
+  ],
+  "console-control-strings": [
+    "1.1.0"
+  ],
+  "loud-rejection": [
+    "1.6.0"
+  ],
+  "restore-cursor": [
+    "2.0.0"
+  ],
+  "estraverse": [
+    "4.3.0",
+    "5.3.0"
+  ],
+  "parent-module": [
+    "1.0.1"
+  ],
+  "tsconfig-paths": [
+    "3.12.0"
+  ],
+  "ws": [
+    "6.2.2"
+  ],
+  "node-gyp": [
+    "3.8.0"
+  ],
+  "is-docker": [
+    "2.2.1"
+  ],
+  "has-symbols": [
+    "1.0.2"
+  ],
+  "copy-anything": [
+    "2.0.6"
+  ],
+  "deep-is": [
+    "0.1.4"
+  ],
+  "pseudomap": [
+    "1.0.2"
+  ],
+  "punycode": [
+    "1.4.1",
+    "2.1.1",
+    "1.3.2"
+  ],
+  "mime-types": [
+    "2.1.34"
+  ],
+  "prelude-ls": [
+    "1.1.2"
+  ],
+  "defaults": [
+    "1.0.3"
+  ],
+  "are-we-there-yet": [
+    "1.1.7"
+  ],
+  "delayed-stream": [
+    "1.0.0"
+  ],
+  "ansi-escapes": [
+    "3.2.0"
+  ],
+  "easy-stack": [
+    "1.0.1"
+  ],
+  "prr": [
+    "1.0.1"
+  ],
+  "run-async": [
+    "2.4.1"
+  ],
+  "html-tags": [
+    "2.0.0"
+  ],
+  "path-dirname": [
+    "1.0.2"
+  ],
+  "camelcase-keys": [
+    "2.1.0"
+  ],
+  "scss-tokenizer": [
+    "0.2.3"
+  ],
+  "rx-lite-aggregates": [
+    "4.0.8"
+  ],
+  "core-js-compat": [
+    "3.21.1"
+  ],
+  "cli-width": [
+    "2.2.1"
+  ],
+  "watchpack-chokidar2": [
+    "2.0.1"
+  ],
+  "assert-plus": [
+    "1.0.0"
+  ],
+  "figures": [
+    "2.0.0"
+  ],
+  "external-editor": [
+    "2.2.0",
+    "3.1.0"
+  ],
+  "@webassemblyjs/helper-buffer": [
+    "1.9.0"
+  ],
+  "psl": [
+    "1.8.0"
+  ],
+  "@webassemblyjs/wast-printer": [
+    "1.9.0"
+  ],
+  "@webassemblyjs/wasm-opt": [
+    "1.9.0"
+  ],
+  "rx-lite": [
+    "4.0.8"
+  ],
+  "@webassemblyjs/helper-wasm-bytecode": [
+    "1.9.0"
+  ],
+  "cssnano-util-raw-cache": [
+    "4.0.1"
+  ],
+  "gauge": [
+    "2.7.4"
+  ],
+  "through": [
+    "2.3.8"
+  ],
+  "shell-quote": [
+    "1.7.3"
+  ],
+  "postcss-discard-empty": [
+    "4.0.1"
+  ],
+  "postcss-discard-duplicates": [
+    "4.0.2"
+  ],
+  "@interactjs/utils": [
+    "1.10.11"
+  ],
+  "postcss-minify-gradients": [
+    "4.0.2"
+  ],
+  "postcss-minify-params": [
+    "4.0.2"
+  ],
+  "fullpage.js": [
+    "3.1.2"
+  ],
+  "@webassemblyjs/wasm-gen": [
+    "1.9.0"
+  ],
+  "postcss-discard-comments": [
+    "4.0.2"
+  ],
+  "postcss-convert-values": [
+    "4.0.1"
+  ],
+  "postcss-normalize-positions": [
+    "4.0.2"
+  ],
+  "css-declaration-sorter": [
+    "4.0.1"
+  ],
+  "postcss-merge-rules": [
+    "4.0.3"
+  ],
+  "postcss-colormin": [
+    "4.0.3"
+  ],
+  "postcss-normalize-string": [
+    "4.0.2"
+  ],
+  "postcss-normalize-charset": [
+    "4.0.1"
+  ],
+  "postcss-normalize-display-values": [
+    "4.0.2"
+  ],
+  "bfj": [
+    "6.1.2"
+  ],
+  "postcss-normalize-unicode": [
+    "4.0.1"
+  ],
+  "postcss-normalize-whitespace": [
+    "4.0.2"
+  ],
+  "postcss-normalize-timing-functions": [
+    "4.0.2"
+  ],
+  "postcss-minify-selectors": [
+    "4.0.2"
+  ],
+  "@webassemblyjs/helper-wasm-section": [
+    "1.9.0"
+  ],
+  "postcss-reduce-transforms": [
+    "4.0.2"
+  ],
+  "mute-stream": [
+    "0.0.7"
+  ],
+  "postcss-normalize-url": [
+    "4.0.1"
+  ],
+  "har-schema": [
+    "2.0.0"
+  ],
+  "postcss-svgo": [
+    "4.0.3"
+  ],
+  "postcss-unique-selectors": [
+    "4.0.1"
+  ],
+  "postcss-normalize-repeat-style": [
+    "4.0.2"
+  ],
+  "@webassemblyjs/helper-api-error": [
+    "1.9.0"
+  ],
+  "source-map-js": [
+    "1.0.2"
+  ],
+  "is-fullwidth-code-point": [
+    "1.0.0",
+    "2.0.0",
+    "3.0.0"
+  ],
+  "code-point-at": [
+    "1.1.0"
+  ],
+  "array-unique": [
+    "0.3.2"
+  ],
+  "postcss-reduce-initial": [
+    "4.0.3"
+  ],
+  "fragment-cache": [
+    "0.2.1"
+  ],
+  "postcss-minify-font-values": [
+    "4.0.2"
+  ],
+  "define-property": [
+    "2.0.2",
+    "0.2.5",
+    "1.0.0"
+  ],
+  "immutable": [
+    "4.0.0"
+  ],
+  "asynckit": [
+    "0.4.0"
+  ],
+  "postcss-calc": [
+    "7.0.5"
+  ],
+  "object.pick": [
+    "1.3.0"
+  ],
+  "regex-not": [
+    "1.0.2"
+  ],
+  "p-try": [
+    "1.0.0",
+    "2.2.0"
+  ],
+  "slice-ansi": [
+    "1.0.0",
+    "2.1.0"
+  ],
+  "to-regex": [
+    "3.0.2"
+  ],
+  "postcss-discard-overridden": [
+    "4.0.1"
+  ],
+  "emoji-regex": [
+    "8.0.0",
+    "7.0.3"
+  ],
+  "https-browserify": [
+    "1.0.0"
+  ],
+  "postcss-ordered-values": [
+    "4.1.2"
+  ],
+  "constants-browserify": [
+    "1.0.0"
+  ],
+  "snapdragon": [
+    "0.8.2"
+  ],
+  "@webassemblyjs/ieee754": [
+    "1.9.0"
+  ],
+  "extglob": [
+    "2.0.4"
+  ],
+  "path-browserify": [
+    "0.0.1"
+  ],
+  "os-browserify": [
+    "0.3.0"
+  ],
+  "tty-browserify": [
+    "0.0.0"
+  ],
+  "nanomatch": [
+    "1.2.13"
+  ],
+  "timers-browserify": [
+    "2.0.12"
+  ],
+  "process": [
+    "0.11.10"
+  ],
+  "domain-browser": [
+    "1.2.0"
+  ],
+  "is-directory": [
+    "0.3.1"
+  ],
+  "stream-browserify": [
+    "2.0.2"
+  ],
+  "@webassemblyjs/leb128": [
+    "1.9.0"
+  ],
+  "error-ex": [
+    "1.3.2"
+  ],
+  "json-parse-even-better-errors": [
+    "2.3.1"
+  ],
+  "async": [
+    "2.6.3"
+  ],
+  "util": [
+    "0.11.1",
+    "0.10.3"
+  ],
+  "glob-to-regexp": [
+    "0.3.0"
+  ],
+  "console-browserify": [
+    "1.2.0"
+  ],
+  "@webassemblyjs/utf8": [
+    "1.9.0"
+  ],
+  "thenify-all": [
+    "1.6.0"
+  ],
+  "url": [
+    "0.11.0"
+  ],
+  "browserify-zlib": [
+    "0.2.0"
+  ],
+  "brace-expansion": [
+    "1.1.11"
+  ],
+  "validate-npm-package-license": [
+    "3.0.4"
+  ],
+  "querystring-es3": [
+    "0.2.1"
+  ],
+  "call-me-maybe": [
+    "1.0.1"
+  ],
+  "prepend-http": [
+    "1.0.4"
+  ],
+  "assert": [
+    "1.5.0"
+  ],
+  "sort-keys": [
+    "1.1.2"
+  ],
+  "hosted-git-info": [
+    "2.8.9"
+  ],
+  "fastparse": [
+    "1.1.2"
+  ],
+  "randombytes": [
+    "2.1.0"
+  ],
+  "@interactjs/snappers": [
+    "1.10.11"
+  ],
+  "param-case": [
+    "2.1.1"
+  ],
+  "query-string": [
+    "4.3.4"
+  ],
+  "vm-browserify": [
+    "1.1.2"
+  ],
+  "cssesc": [
+    "3.0.0"
+  ],
+  "postcss-merge-longhand": [
+    "4.0.11"
+  ],
+  "import-cwd": [
+    "2.1.0"
+  ],
+  "mimic-fn": [
+    "1.2.0",
+    "2.1.0"
+  ],
+  "icss-replace-symbols": [
+    "1.1.0"
+  ],
+  "chownr": [
+    "1.1.4"
+  ],
+  "object-inspect": [
+    "1.12.0"
+  ],
+  "mississippi": [
+    "2.0.0",
+    "3.0.0"
+  ],
+  "crypto-browserify": [
+    "3.12.0"
+  ],
+  "promise-inflight": [
+    "1.0.1"
+  ],
+  "camel-case": [
+    "3.0.0"
+  ],
+  "esprima": [
+    "4.0.1"
+  ],
+  "color-name": [
+    "1.1.4",
+    "1.1.3"
+  ],
+  "infer-owner": [
+    "1.0.4"
+  ],
+  "move-concurrently": [
+    "1.0.1"
+  ],
+  "binary-extensions": [
+    "1.13.1",
+    "2.2.0"
+  ],
+  "for-in": [
+    "1.0.2"
+  ],
+  "repeat-element": [
+    "1.1.4"
+  ],
+  "snapdragon-node": [
+    "2.1.1"
+  ],
+  "split-string": [
+    "3.1.0"
+  ],
+  "fill-range": [
+    "7.0.1",
+    "4.0.0"
+  ],
+  "merge-source-map": [
+    "1.1.0"
+  ],
+  "@jridgewell/resolve-uri": [
+    "3.0.5"
+  ],
+  "consolidate": [
+    "0.15.1"
+  ],
+  "@jridgewell/sourcemap-codec": [
+    "1.4.11"
+  ],
+  "is-relative": [
+    "1.0.0"
+  ],
+  "parse-passwd": [
+    "1.0.0"
+  ],
+  "is-number": [
+    "4.0.0",
+    "3.0.0",
+    "7.0.0"
+  ],
+  "events": [
+    "3.3.0"
+  ],
+  "urix": [
+    "0.1.0"
+  ],
+  "resolve-dir": [
+    "1.0.1"
+  ],
+  "detect-file": [
+    "1.0.0"
+  ],
+  "object.getownpropertydescriptors": [
+    "2.1.3"
+  ],
+  "lodash._getnative": [
+    "3.9.1"
+  ],
+  "lodash.isarguments": [
+    "3.1.0"
+  ],
+  "lodash.isarray": [
+    "3.0.4"
+  ],
+  "vue-template-es2015-compiler": [
+    "1.9.1"
+  ],
+  "@webassemblyjs/wast-parser": [
+    "1.9.0"
+  ],
+  "through2-filter": [
+    "3.0.0"
+  ],
+  "source-map-resolve": [
+    "0.5.3"
+  ],
+  "unique-filename": [
+    "1.1.1"
+  ],
+  "lodash._root": [
+    "3.0.1"
+  ],
+  "relateurl": [
+    "0.2.7"
+  ],
+  "is-windows": [
+    "1.0.2"
+  ],
+  "expand-tilde": [
+    "2.0.2"
+  ],
+  "fast-deep-equal": [
+    "1.1.0",
+    "3.1.3"
+  ],
+  "argparse": [
+    "1.0.10"
+  ],
+  "stream-shift": [
+    "1.0.1"
+  ],
+  "stream-http": [
+    "2.8.3"
+  ],
+  "compression": [
+    "1.7.4"
+  ],
+  "batch-processor": [
+    "1.0.0"
+  ],
+  "any-promise": [
+    "1.3.0"
+  ],
+  "del": [
+    "4.1.1"
+  ],
+  "parse-filepath": [
+    "1.0.2"
+  ],
+  "internal-ip": [
+    "4.3.0"
+  ],
+  "is-absolute-url": [
+    "2.1.0",
+    "3.0.3"
+  ],
+  "killable": [
+    "1.0.1"
+  ],
+  "p-retry": [
+    "3.0.1"
+  ],
+  "opn": [
+    "5.5.0"
+  ],
+  "bonjour": [
+    "3.5.0"
+  ],
+  "import-local": [
+    "2.0.0"
+  ],
+  "buffer": [
+    "4.9.2"
+  ],
+  "ip": [
+    "1.1.5"
+  ],
+  "uglify-js": [
+    "3.4.10"
+  ],
+  "json-schema-traverse": [
+    "0.4.1",
+    "0.3.1"
+  ],
+  "@interactjs/types": [
+    "1.10.11"
+  ],
+  "fast-json-stable-stringify": [
+    "2.1.0"
+  ],
+  "@babel/helper-wrap-function": [
+    "7.16.8"
+  ],
+  "html-entities": [
+    "1.4.0"
+  ],
+  "webpack-log": [
+    "2.0.0"
+  ],
+  "duplexer": [
+    "0.1.2"
+  ],
+  "connect-history-api-fallback": [
+    "1.6.0"
+  ],
+  "co": [
+    "4.6.0"
+  ],
+  "lcid": [
+    "1.0.0"
+  ],
+  "buffer-equal": [
+    "1.0.0"
+  ],
+  "unicode-match-property-ecmascript": [
+    "2.0.0"
+  ],
+  "unicode-match-property-value-ecmascript": [
+    "2.0.0"
+  ],
+  "pinkie-promise": [
+    "2.0.1"
+  ],
+  "locate-path": [
+    "3.0.0",
+    "2.0.0",
+    "5.0.0"
+  ],
+  "callsites": [
+    "0.2.0",
+    "3.1.0",
+    "2.0.0"
+  ],
+  "@babel/helper-explode-assignable-expression": [
+    "7.16.7"
+  ],
+  "spdy": [
+    "4.0.2"
+  ],
+  "caller-callsite": [
+    "2.0.0"
+  ],
+  "shebang-regex": [
+    "1.0.0",
+    "3.0.0"
+  ],
+  "load-json-file": [
+    "1.1.0"
+  ],
+  "indent-string": [
+    "2.1.0"
+  ],
+  "write": [
+    "0.2.1",
+    "1.0.3"
+  ],
+  "lodash.debounce": [
+    "4.0.8"
+  ],
+  "http-proxy-middleware": [
+    "0.19.1"
+  ],
+  "osenv": [
+    "0.1.5"
+  ],
+  "isexe": [
+    "2.0.0"
+  ],
+  "currently-unhandled": [
+    "0.4.1"
+  ],
+  "@types/node": [
+    "17.0.19"
+  ],
+  "@types/json5": [
+    "0.0.29"
+  ],
+  "circular-json": [
+    "0.3.3"
+  ],
+  "async-limiter": [
+    "1.0.1"
+  ],
+  "flatted": [
+    "2.0.2"
+  ],
+  "js-base64": [
+    "2.6.4"
+  ],
+  "has-unicode": [
+    "2.0.1"
+  ],
+  "aproba": [
+    "1.2.0"
+  ],
+  "wide-align": [
+    "1.1.5"
+  ],
+  "nopt": [
+    "3.0.6"
+  ],
+  "delegates": [
+    "1.0.0"
+  ],
+  "has-tostringtag": [
+    "1.0.0"
+  ],
+  "webpack-dev-middleware": [
+    "3.7.3"
+  ],
+  "uniqs": [
+    "2.0.0"
+  ],
+  "alphanum-sort": [
+    "1.0.2"
+  ],
+  "postcss-selector-parser": [
+    "3.1.2",
+    "6.0.9"
+  ],
+  "cssnano-util-get-arguments": [
+    "4.0.0"
+  ],
+  "cssnano-util-same-parent": [
+    "4.0.1"
+  ],
+  "color": [
+    "3.2.1"
+  ],
+  "caniuse-api": [
+    "3.0.0"
+  ],
+  "@xtuc/long": [
+    "4.2.2"
+  ],
+  "chardet": [
+    "0.7.0",
+    "0.4.2"
+  ],
+  "cssnano-util-get-match": [
+    "4.0.0"
+  ],
+  "bluebird": [
+    "3.7.2"
+  ],
+  "number-is-nan": [
+    "1.0.1"
+  ],
+  "map-cache": [
+    "0.2.2"
+  ],
+  "is-descriptor": [
+    "0.1.6",
+    "1.0.2"
+  ],
+  "check-types": [
+    "8.0.3"
+  ],
+  "jsprim": [
+    "1.4.2"
+  ],
+  "timsort": [
+    "0.3.0"
+  ],
+  "astral-regex": [
+    "1.0.0"
+  ],
+  "base": [
+    "0.11.2"
+  ],
+  "setimmediate": [
+    "1.0.5"
+  ],
+  "strip-bom": [
+    "2.0.0",
+    "3.0.0"
+  ],
+  "tmp": [
+    "0.0.33"
+  ],
+  "is-what": [
+    "3.14.1"
+  ],
+  "safe-regex": [
+    "1.1.0"
+  ],
+  "use": [
+    "3.1.1"
+  ],
+  "hoopy": [
+    "0.1.4"
+  ],
+  "express": [
+    "4.17.3"
+  ],
+  "@xtuc/ieee754": [
+    "1.2.0"
+  ],
+  "thenify": [
+    "3.3.1"
+  ],
+  "balanced-match": [
+    "1.0.2"
+  ],
+  "spdx-correct": [
+    "3.1.1"
+  ],
+  "expand-brackets": [
+    "2.1.4"
+  ],
+  "is-plain-obj": [
+    "1.1.0"
+  ],
+  "css-color-names": [
+    "0.0.4"
+  ],
+  "strict-uri-encode": [
+    "1.1.0"
+  ],
+  "amdefine": [
+    "1.0.1"
+  ],
+  "tryer": [
+    "1.0.1"
+  ],
+  "concat-map": [
+    "0.0.1"
+  ],
+  "uri-js": [
+    "4.4.1"
+  ],
+  "import-from": [
+    "2.1.0"
+  ],
+  "is-arrayish": [
+    "0.2.1",
+    "0.3.2"
+  ],
+  "lines-and-columns": [
+    "1.2.4"
+  ],
+  "is-color-stop": [
+    "1.1.0"
+  ],
+  "parallel-transform": [
+    "1.2.0"
+  ],
+  "vendors": [
+    "1.0.4"
+  ],
+  "spdx-expression-parse": [
+    "3.0.1"
+  ],
+  "renderkid": [
+    "2.0.7"
+  ],
+  "tinymce": [
+    "5.10.3"
+  ],
+  "from2": [
+    "2.3.0"
+  ],
+  "run-queue": [
+    "1.0.3"
+  ],
+  "no-case": [
+    "2.3.2"
+  ],
+  "create-hmac": [
+    "1.1.7"
+  ],
+  "upper-case": [
+    "1.1.3"
+  ],
+  "stream-each": [
+    "1.2.3"
+  ],
+  "browserify-cipher": [
+    "1.0.1"
+  ],
+  "snapdragon-util": [
+    "3.0.1"
+  ],
+  "error-stack-parser": [
+    "2.0.7"
+  ],
+  "to-regex-range": [
+    "2.1.1",
+    "5.0.1"
+  ],
+  "copy-concurrently": [
+    "1.0.5"
+  ],
+  "is-unc-path": [
+    "1.0.0"
+  ],
+  "repeat-string": [
+    "1.6.1"
+  ],
+  "randomfill": [
+    "1.0.4"
+  ],
+  "global-modules": [
+    "1.0.0"
+  ],
+  "diffie-hellman": [
+    "5.0.3"
+  ],
+  "querystring": [
+    "0.2.0"
+  ],
+  "iconv-lite": [
+    "0.4.24"
+  ],
+  "decode-uri-component": [
+    "0.2.0"
+  ],
+  "browserify-sign": [
+    "4.2.1"
+  ],
+  "@webassemblyjs/helper-fsm": [
+    "1.9.0"
+  ],
+  "@webassemblyjs/helper-code-frame": [
+    "1.9.0"
+  ],
+  "create-hash": [
+    "1.2.0"
+  ],
+  "@webassemblyjs/floating-point-hex-parser": [
+    "1.9.0"
+  ],
+  "picomatch": [
+    "2.3.1"
+  ],
+  "fstream": [
+    "1.0.12"
+  ],
+  "fs-write-stream-atomic": [
+    "1.0.10"
+  ],
+  "unique-slug": [
+    "2.0.2"
+  ],
+  "source-map-support": [
+    "0.5.21"
+  ],
+  "resolve-url": [
+    "0.2.1"
+  ],
+  "atob": [
+    "2.1.2"
+  ],
+  "builtin-status-codes": [
+    "3.0.0"
+  ],
+  "create-ecdh": [
+    "4.0.4"
+  ],
+  "compressible": [
+    "2.0.18"
+  ],
+  "to-arraybuffer": [
+    "1.0.1"
+  ],
+  "path-root": [
+    "0.1.1"
+  ],
+  "on-headers": [
+    "1.0.2"
+  ],
+  "array-flatten": [
+    "1.1.1",
+    "2.1.2"
+  ],
+  "is-path-cwd": [
+    "2.2.0"
+  ],
+  "bytes": [
+    "3.0.0",
+    "3.1.2"
+  ],
+  "vary": [
+    "1.1.2"
+  ],
+  "is-path-in-cwd": [
+    "2.1.0"
+  ],
+  "p-map": [
+    "2.1.0"
+  ],
+  "@babel/runtime-corejs2": [
+    "7.17.2"
+  ],
+  "resolve-cwd": [
+    "2.0.0"
+  ],
+  "unicode-canonical-property-names-ecmascript": [
+    "2.0.0"
+  ],
+  "unicode-property-aliases-ecmascript": [
+    "2.0.0"
+  ],
+  "pinkie": [
+    "2.0.4"
+  ],
+  "selfsigned": [
+    "1.10.14"
+  ],
+  "pbkdf2": [
+    "3.1.2"
+  ],
+  "ipaddr.js": [
+    "1.9.1"
+  ],
+  "ieee754": [
+    "1.2.1"
+  ],
+  "dns-txt": [
+    "2.0.2"
+  ],
+  "sshpk": [
+    "1.17.0"
+  ],
+  "base64-js": [
+    "1.5.1"
+  ],
+  "stylehacks": [
+    "4.0.3"
+  ],
+  "p-locate": [
+    "3.0.0",
+    "2.0.0",
+    "4.1.0"
+  ],
+  "ansi-html-community": [
+    "0.0.8"
+  ],
+  "repeating": [
+    "2.0.1"
+  ],
+  "sprintf-js": [
+    "1.0.3"
+  ],
+  "handle-thing": [
+    "2.0.1"
+  ],
+  "invert-kv": [
+    "1.0.0"
+  ],
+  "ip-regex": [
+    "2.1.0"
+  ],
+  "os-tmpdir": [
+    "1.0.2"
+  ],
+  "array-find-index": [
+    "1.0.2"
+  ],
+  "os-homedir": [
+    "1.0.2"
+  ],
+  "http-deceiver": [
+    "1.2.7"
+  ],
+  "dns-equal": [
+    "1.0.0"
+  ],
+  "multicast-dns-service-types": [
+    "1.1.0"
+  ],
+  "abbrev": [
+    "1.1.1"
+  ],
+  "deep-equal": [
+    "1.1.1"
+  ],
+  "multicast-dns": [
+    "6.2.3"
+  ],
+  "range-parser": [
+    "1.2.1"
+  ],
+  "select-hose": [
+    "2.0.0"
+  ],
+  "dot-prop": [
+    "5.3.0"
+  ],
+  "lodash.uniq": [
+    "4.5.0"
+  ],
+  "lodash.memoize": [
+    "4.1.2"
+  ],
+  "is-accessor-descriptor": [
+    "1.0.0",
+    "0.1.6"
+  ],
+  "is-data-descriptor": [
+    "1.0.0",
+    "0.1.4"
+  ],
+  "indexes-of": [
+    "1.0.1"
+  ],
+  "uniq": [
+    "1.0.1"
+  ],
+  "public-encrypt": [
+    "4.0.3"
+  ],
+  "mixin-deep": [
+    "1.3.2"
+  ],
+  "pascalcase": [
+    "0.1.1"
+  ],
+  "pako": [
+    "1.0.11"
+  ],
+  "retry": [
+    "0.12.0"
+  ],
+  "mime-db": [
+    "1.51.0",
+    "1.52.0"
+  ],
+  "content-type": [
+    "1.0.4"
+  ],
+  "verror": [
+    "1.10.0"
+  ],
+  "cookie-signature": [
+    "1.0.6"
+  ],
+  "sockjs": [
+    "0.3.24"
+  ],
+  "extsprintf": [
+    "1.3.0",
+    "1.4.1"
+  ],
+  "ext": [
+    "1.6.0"
+  ],
+  "ret": [
+    "0.1.15"
+  ],
+  "escape-html": [
+    "1.0.3"
+  ],
+  "encodeurl": [
+    "1.0.2"
+  ],
+  "finalhandler": [
+    "1.1.2"
+  ],
+  "merge-descriptors": [
+    "1.0.1"
+  ],
+  "sockjs-client": [
+    "1.5.2"
+  ],
+  "fresh": [
+    "0.5.2"
+  ],
+  "methods": [
+    "1.1.2"
+  ],
+  "http-proxy": [
+    "1.18.1"
+  ],
+  "class-utils": [
+    "0.3.6"
+  ],
+  "cache-base": [
+    "1.0.1"
+  ],
+  "on-finished": [
+    "2.3.0"
+  ],
+  "parseurl": [
+    "1.3.3"
+  ],
+  "component-emitter": [
+    "1.3.0"
+  ],
+  "path-to-regexp": [
+    "0.1.7"
+  ],
+  "type-is": [
+    "1.6.18"
+  ],
+  "utils-merge": [
+    "1.0.1"
+  ],
+  "posix-character-classes": [
+    "0.1.1"
+  ],
+  "etag": [
+    "1.8.1"
+  ],
+  "loglevel": [
+    "1.8.0"
+  ],
+  "statuses": [
+    "1.5.0"
+  ],
+  "serve-index": [
+    "1.9.1"
+  ],
+  "spdx-exceptions": [
+    "2.3.0"
+  ],
+  "hsl-regex": [
+    "1.0.0"
+  ],
+  "depd": [
+    "1.1.2"
+  ],
+  "hsla-regex": [
+    "1.0.0"
+  ],
+  "hex-color-regex": [
+    "1.1.0"
+  ],
+  "lower-case": [
+    "1.1.4"
+  ],
+  "spdy-transport": [
+    "3.0.0"
+  ],
+  "rgb-regex": [
+    "1.0.1"
+  ],
+  "cyclist": [
+    "1.0.1"
+  ],
+  "rgba-regex": [
+    "1.0.0"
+  ],
+  "ripemd160": [
+    "2.0.2"
+  ],
+  "dom-converter": [
+    "0.2.0"
+  ],
+  "codemirror": [
+    "5.65.2"
+  ],
+  "svgo": [
+    "1.3.2"
+  ],
+  "evp_bytestokey": [
+    "1.0.3"
+  ],
+  "unc-path-regex": [
+    "0.1.2"
+  ],
+  "proxy-addr": [
+    "2.0.7"
+  ],
+  "iferr": [
+    "0.1.5"
+  ],
+  "sha.js": [
+    "2.4.11"
+  ],
+  "global-prefix": [
+    "1.0.2"
+  ],
+  "browserify-rsa": [
+    "4.1.0"
+  ],
+  "bn.js": [
+    "4.12.0",
+    "5.2.0"
+  ],
+  "safer-buffer": [
+    "2.1.2"
+  ],
+  "type": [
+    "1.2.0",
+    "2.6.0"
+  ],
+  "miller-rabin": [
+    "4.0.1"
+  ],
+  "md5.js": [
+    "1.3.5"
+  ],
+  "parse-asn1": [
+    "5.1.6"
+  ],
+  "path-root-regex": [
+    "0.1.2"
+  ],
+  "browserify-aes": [
+    "1.2.0"
+  ],
+  "is-path-inside": [
+    "2.1.0"
+  ],
+  "tar": [
+    "2.2.2"
+  ],
+  "browserify-des": [
+    "1.0.2"
+  ],
+  "elliptic": [
+    "6.5.4"
+  ],
+  "buffer-indexof": [
+    "1.1.1"
+  ],
+  "getpass": [
+    "0.1.7"
+  ],
+  "bcrypt-pbkdf": [
+    "1.0.2"
+  ],
+  "jsbn": [
+    "0.1.1"
+  ],
+  "is-finite": [
+    "1.1.0"
+  ],
+  "ecc-jsbn": [
+    "0.1.2"
+  ],
+  "tweetnacl": [
+    "0.14.5"
+  ],
+  "color-string": [
+    "1.9.0"
+  ],
+  "is-arguments": [
+    "1.1.1"
+  ],
+  "is-date-object": [
+    "1.0.5"
+  ],
+  "is-obj": [
+    "2.0.0"
+  ],
+  "thunky": [
+    "1.1.0"
+  ],
+  "dns-packet": [
+    "1.3.4"
+  ],
+  "dashdash": [
+    "1.14.1"
+  ],
+  "object-is": [
+    "1.1.5"
+  ],
+  "cipher-base": [
+    "1.0.4"
+  ],
+  "unpipe": [
+    "1.0.0"
+  ],
+  "css-select": [
+    "2.1.0",
+    "4.2.1"
+  ],
+  "faye-websocket": [
+    "0.11.4"
+  ],
+  "static-extend": [
+    "0.1.2"
+  ],
+  "json3": [
+    "3.3.3"
+  ],
+  "requires-port": [
+    "1.0.0"
+  ],
+  "collection-visit": [
+    "1.0.0"
+  ],
+  "set-value": [
+    "2.0.1"
+  ],
+  "has-value": [
+    "1.0.0",
+    "0.3.1"
+  ],
+  "is-regex": [
+    "1.1.4"
+  ],
+  "websocket-driver": [
+    "0.7.4"
+  ],
+  "eventemitter3": [
+    "4.0.7"
+  ],
+  "ee-first": [
+    "1.1.1"
+  ],
+  "unset-value": [
+    "1.0.0"
+  ],
+  "eventsource": [
+    "1.1.0"
+  ],
+  "union-value": [
+    "1.0.1"
+  ],
+  "media-typer": [
+    "0.3.0"
+  ],
+  "content-disposition": [
+    "0.5.4"
+  ],
+  "json-schema": [
+    "0.4.0"
+  ],
+  "detect-node": [
+    "2.1.0"
+  ],
+  "wbuf": [
+    "1.7.3"
+  ],
+  "element-ui": [
+    "2.13.1"
+  ],
+  "hash-base": [
+    "3.1.0"
+  ],
+  "spdx-license-ids": [
+    "3.0.11"
+  ],
+  "accepts": [
+    "1.3.8"
+  ],
+  "cookie": [
+    "0.4.2"
+  ],
+  "setprototypeof": [
+    "1.2.0",
+    "1.1.0"
+  ],
+  "body-parser": [
+    "1.19.2"
+  ],
+  "to-object-path": [
+    "0.3.0"
+  ],
+  "send": [
+    "0.17.2"
+  ],
+  "css-select-base-adapter": [
+    "0.1.1"
+  ],
+  "sax": [
+    "1.2.4"
+  ],
+  "utila": [
+    "0.4.0"
+  ],
+  "stable": [
+    "0.1.8"
+  ],
+  "ini": [
+    "1.3.8"
+  ],
+  "serve-static": [
+    "1.14.2"
+  ],
+  "obuf": [
+    "1.1.2"
+  ],
+  "forwarded": [
+    "0.2.0"
+  ],
+  "unquote": [
+    "1.1.1"
+  ],
+  "http-errors": [
+    "1.6.3",
+    "1.8.1"
+  ],
+  "coa": [
+    "2.0.2"
+  ],
+  "brorand": [
+    "1.1.0"
+  ],
+  "batch": [
+    "0.6.1"
+  ],
+  "minimalistic-assert": [
+    "1.0.1"
+  ],
+  "block-stream": [
+    "0.0.9"
+  ],
+  "lodash": [
+    "4.17.21"
+  ],
+  "stackframe": [
+    "1.2.1"
+  ],
+  "hmac-drbg": [
+    "1.0.1"
+  ],
+  "simple-swizzle": [
+    "0.2.2"
+  ],
+  "boolbase": [
+    "1.0.0"
+  ],
+  "buffer-xor": [
+    "1.0.3"
+  ],
+  "minimalistic-crypto-utils": [
+    "1.0.1"
+  ],
+  "map-visit": [
+    "1.0.0"
+  ],
+  "nth-check": [
+    "1.0.2",
+    "2.0.1"
+  ],
+  "object-visit": [
+    "1.0.1"
+  ],
+  "has-values": [
+    "1.0.0",
+    "0.1.4"
+  ],
+  "asn1": [
+    "0.2.6"
+  ],
+  "babel-helper-vue-jsx-merge-props": [
+    "2.0.3"
+  ],
+  "css-what": [
+    "3.4.2",
+    "5.1.0"
+  ],
+  "original": [
+    "1.0.2"
+  ],
+  "asn1.js": [
+    "5.4.1"
+  ],
+  "hpack.js": [
+    "2.1.6"
+  ],
+  "url-parse": [
+    "1.5.10"
+  ],
+  "destroy": [
+    "1.0.4"
+  ],
+  "normalize-wheel": [
+    "1.0.1"
+  ],
+  "@types/q": [
+    "1.5.5"
+  ],
+  "q": [
+    "1.5.1"
+  ],
+  "regexp.prototype.flags": [
+    "1.4.1"
+  ],
+  "node-forge": [
+    "0.10.0"
+  ],
+  "websocket-extensions": [
+    "0.1.4"
+  ],
+  "des.js": [
+    "1.0.1"
+  ],
+  "object-copy": [
+    "0.1.0"
+  ],
+  "hash.js": [
+    "1.1.7"
+  ],
+  "querystringify": [
+    "2.2.0"
+  ],
+  "raw-body": [
+    "2.4.3"
+  ],
+  "highlight.js": [
+    "10.7.3"
+  ],
+  "resize-observer-polyfill": [
+    "1.5.1"
+  ],
+  "throttle-debounce": [
+    "1.1.0"
+  ],
+  "copy-descriptor": [
+    "0.1.1"
+  ],
+  "csso": [
+    "4.2.0"
+  ],
+  "async-validator": [
+    "1.8.5"
+  ],
+  "http-parser-js": [
+    "0.5.5"
+  ],
+  "toidentifier": [
+    "1.0.1"
+  ],
+  "css-tree": [
+    "1.0.0-alpha.37",
+    "1.1.3"
+  ],
+  "negotiator": [
+    "0.6.3"
+  ],
+  "vxe-table": [
+    "3.4.15"
+  ],
+  "mdn-data": [
+    "2.0.4",
+    "2.0.14"
+  ],
+  "regenerate-unicode-properties": [
+    "10.0.1"
+  ],
+  "caniuse-lite": [
+    "1.0.30001312"
+  ],
+  "pdfjs-dist": [
+    "2.6.347"
+  ],
+  "echarts": [
+    "4.9.0"
+  ],
+  "core-js": [
+    "2.6.12",
+    "3.21.1"
+  ],
+  "es5-ext": [
+    "0.10.53"
+  ],
+  "next-tick": [
+    "1.0.0"
+  ],
+  "prettier": [
+    "2.5.1"
+  ],
+  "es-abstract": [
+    "1.19.1"
+  ],
+  "internal-slot": [
+    "1.0.3"
+  ],
+  "zrender": [
+    "4.3.2"
+  ],
+  "get-symbol-description": [
+    "1.0.0"
+  ],
+  "is-shared-array-buffer": [
+    "1.0.1"
+  ],
+  "is-callable": [
+    "1.2.4"
+  ],
+  "unbox-primitive": [
+    "1.0.1"
+  ],
+  "string.prototype.trimstart": [
+    "1.0.4"
+  ],
+  "string.prototype.trimend": [
+    "1.0.4"
+  ],
+  "es-to-primitive": [
+    "1.2.1"
+  ],
+  "has-bigints": [
+    "1.0.1"
+  ],
+  "which-boxed-primitive": [
+    "1.0.2"
+  ],
+  "is-symbol": [
+    "1.0.4"
+  ],
+  "is-negative-zero": [
+    "2.0.2"
+  ],
+  "is-boolean-object": [
+    "1.1.2"
+  ],
+  "is-number-object": [
+    "1.0.6"
+  ],
+  "is-bigint": [
+    "1.0.4"
+  ],
+  "is-weakref": [
+    "1.0.2"
+  ],
+  "rxjs": [
+    "6.6.7"
+  ]
+}

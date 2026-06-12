@@ -1,0 +1,197 @@
+
+//单独分页组件样式
+.single-page {
+  padding: 4px 12px 0 12px;
+
+
+  &__header {
+    .vxe-toolbar{
+      background-color:transparent;
+    }
+    .el-row {
+
+    }
+  }
+
+  &__body1 {
+    //position: absolute;
+    overflow: hidden;
+    width: 100%;
+    //height: calc(100vh - 220px);
+    overflow-y: auto;
+
+    .vxe-table
+    .vxe-table--body-wrapper {
+      //background-color: red;
+      max-height: calc(100vh - 232px);
+    }
+  }
+
+  &__body2 {
+    //position: absolute;
+    overflow: hidden;
+    width: 100%;
+    //height: calc(100vh - 220px);
+    overflow-y: auto;
+
+    .vxe-table
+    .vxe-table--body-wrapper {
+      //background-color: red;
+      max-height: calc(100vh - 192px);
+    }
+  }
+
+  &__pagination {
+    position: absolute;
+    //bottom: 0px;
+    width: calc(100% - 24px);
+  }
+}
+
+
+//左右分割页面+分页组件样式
+.split-page {
+  height: calc(100vh - 90px);
+
+  .el-card {
+    height: calc(100vh - 99px);
+  }
+
+  .leftContent {
+    padding: 4px 2px 4px 4px;
+
+    .el-input {
+      padding: 6px 0 0 4px;
+    }
+
+    .el-tree {
+
+      //background-color: red;
+      margin-left: 4px;
+      margin-top: 10px;
+      max-height: calc(100vh - 148px);
+
+      overflow-y: auto;
+
+      .el-tree-node__content:hover {
+        background-color: #DDDDDD;
+      }
+    }
+  }
+
+  .rightContent{
+    padding: 0 8px 0 4px;
+  }
+
+  &__header {
+    .vxe-toolbar{
+      background-color:transparent;
+    }
+    .el-row {
+
+    }
+  }
+
+  &__body1 {
+    //position: absolute;
+    overflow: hidden;
+    width: 100%;
+    //height: calc(100vh - 220px);
+    overflow-y: auto;
+
+    .vxe-table
+    .vxe-table--body-wrapper {
+      overflow-x: hidden;
+      //background-color: red;
+      max-height: calc(100vh - 227px);
+    }
+  }
+
+  &__body2 {
+    //position: absolute;
+    overflow: hidden;
+    width: 100%;
+    //height: calc(100vh - 220px);
+    overflow-y: auto;
+
+    .vxe-table
+    .vxe-table--body-wrapper {
+      //background-color: red;
+      max-height: calc(100vh - 188px);
+      overflow-x: hidden;
+    }
+  }
+
+  &__pagination {
+    //position: absolute;
+    bottom: 0px;
+    //width: 100%;
+    width: calc(100%);
+  }
+}
+
+//左右分割页面,右侧自由布局样式
+.split-complex-page {
+  height: calc(100vh - 90px);
+
+  .el-card {
+    height: calc(100vh - 99px);
+  }
+
+  .leftContent {
+    padding: 4px 2px 4px 4px;
+
+    .el-input {
+      padding: 6px 0 0 4px;
+    }
+
+    .el-tree {
+
+      //background-color: red;
+      margin-left: 4px;
+      margin-top: 10px;
+      max-height: calc(100vh - 148px);
+
+      overflow-y: auto;
+
+      .el-tree-node__content:hover {
+        background-color: #DDDDDD;
+      }
+    }
+  }
+
+  .rightContent{
+    padding: 0 8px 0 4px;
+  }
+
+  &__header {
+    .vxe-toolbar{
+      background-color:transparent;
+    }
+    .el-row {
+
+    }
+  }
+
+  &__body {
+    //position: absolute;
+    overflow: hidden;
+    width: 100%;
+    //height: calc(100vh - 220px);
+    overflow-y: auto;
+
+    //.vxe-table
+    //.vxe-table--body-wrapper {
+    //  overflow-x: hidden;
+    //  //background-color: red;
+    //  max-height: calc(100vh - 227px);
+    //}
+  }
+
+  //&__pagination {
+  //  //position: absolute;
+  //  bottom: 0px;
+  //  //width: 100%;
+  //  width: calc(100%);
+  //}
+}

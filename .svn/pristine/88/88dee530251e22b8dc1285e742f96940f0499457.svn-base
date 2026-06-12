@@ -1,0 +1,168 @@
+@import "mixi";
+
+.theme-bg{
+/* 侧边栏菜单
+------------------------------------------------------------------------------------------------------*/
+//侧边栏色彩配置
+.site-sidebar--fold{
+  .site-sidebar{
+    .site-sidebar__menu{
+      border-right: none;
+    }
+  }
+}
+.site-sidebar {
+  //background: rgba(mix($dark--bg--color,#000,80%),.8) !important;
+  //box-shadow:  1px 0 0 0 rgba(0, 0, 0, 1),2px 0 4px 0 rgba(0, 0, 0, 0.3), 2px 0 8px 0 rgba(0, 0, 0, 0.1);
+}
+
+.site-sidebar, .site-sidebar-popper {
+  .el-menu-item {
+    //border-bottom:1px solid rgba(0,0,0,0.3);
+  }
+
+  .el-submenu__title {
+    //border-bottom: 1px solid rgba(0,0,0,0.3);
+  }
+
+  .sidebar-logo {
+    //background-color: mix($light--sidebar--bg,#000,90%)
+  }
+
+  .el-icon-arrow-down {
+    color: mix(#FFF, $light--sidebar--bg, 50%);
+  }
+
+  .el-menu {
+    .menu-icon, .el-menu--collapse .menu-icon, .el-submenu > .el-submenu__title .menu-icon {
+      color: rgba(255,255,255,0.7);
+    }
+
+    .el-menu-item,
+    .el-submenu > .el-submenu__title {
+      color: $light--color--text-7;
+      background-color: rgba(255,255,255,0.1);
+
+      &:focus,
+      &:hover {
+        color: mix(#FFF, $light--color--text-7, 60%);
+        //color: red;
+        background-color: rgba(255, 255, 255, 0.08);
+      }
+    }
+
+    .el-menu,
+    .el-submenu.is-opened {
+      //background-color: rgba(0,0,0,0.2);
+      border-color: mix($light--sidebar--bg, #5b6ca2, 30%);
+    }
+
+    .el-menu-item.is-active{
+      //color: mix(#FFF, $light--color--text-7, 80%);
+      background-color: rgba($light--color--primary,0.8);
+    }
+  }
+}
+
+
+//展开样式
+.site-sidebar{
+  .site-sidebar__menu.el-menu{
+    background-color: rgba(0,0,0,0.1) ;
+    .el-menu{
+      background-color: rgba(0,0,0,0) ;
+    }
+  }
+  .el-submenu {
+    .el-submenu__title {
+      //左侧
+      i {
+        color: rgba(255, 255, 255, 0.6);
+      }
+    }
+    .el-submenu {
+      .el-submenu__title {
+        //border-bottom-color: mix(#000, $light--sidebar--bg, 20%);
+      }
+    }
+  }
+
+
+  .sidebar-logo > h4 {
+    color: #FFF;
+  }
+
+  &__menu-icon {
+    color: inherit !important;
+  }
+}
+/* 侧边栏菜单 end
+------------------------------------------------------------------------------------------------------ */
+
+
+
+/* 内容模块
+------------------------------ */
+
+.site-content {
+  &__wrapper {
+    background-color:rgba(255,255,255,0.8);
+  }
+  > .el-tabs {
+    > .el-tabs__header {
+      //border-bottom: 1px solid rgba(0,0,0,0.1);
+      //box-shadow: none;
+      > .el-tabs__nav-wrap {
+        &:after {
+          display: none;
+        }
+      }
+    }
+
+    > .el-tabs__content {
+      //tabs 右键弹出菜单
+      > .site-tabs__option {
+        background-color: #FFFFFF;
+        box-shadow: 0 0 6px 0 rgba(0, 0, 0, 0.3), 0 0 3px 0 rgba(0, 0, 0, 0.1);
+        > li {
+          border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        > li:last-child {
+          border-bottom: none;
+        }
+
+        > li:hover {
+          background-color: rgba(0, 0, 0, 0.05);
+        }
+      }
+      > .site-tabs__tools:hover {
+        background-color: rgba(0, 0, 0, 0.2);
+      }
+
+      > .site-tabs__tools:active .fa {
+        transition: all 0.2s;
+        transform: rotate(360deg);
+      }
+    }
+  }
+}
+
+//顶部栏菜单
+.site-navbar {
+  .el-menu{
+    background-color:transparent !important;
+  }
+  .el-submenu__title {
+    background-color: transparent;
+  }
+
+  .el-menu--horizontal > .el-submenu .el-submenu__title:hover {
+    background-color: transparent;
+  }
+
+  &__body {
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+  }
+}
+}
